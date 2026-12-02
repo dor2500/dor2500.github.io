@@ -7,6 +7,8 @@ import { PLATFORM_LABEL } from '../data/curated'
 import { Mockup } from './Mockups'
 import { GithubIcon } from './Header'
 import { EASE, slide } from './Motion'
+import { useSound } from '../sound'
+import { useToast } from './DynamicIsland'
 
 export function ProjectModal({ repo, morph, onClose }: { repo: Repo | null; morph: boolean; onClose: () => void }) {
   return <AnimatePresence>{repo && <Dialog key={repo.name} repo={repo} morph={morph} onClose={onClose} />}</AnimatePresence>
@@ -15,6 +17,8 @@ export function ProjectModal({ repo, morph, onClose }: { repo: Repo | null; morp
 function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose: () => void }) {
   const { t, pick } = useI18n()
   const f = useFormat()
+  const sound = useSound()
+  const toast = useToast()
   const panel = useRef<HTMLDivElement>(null)
   const [i, setI] = useState(0)
   const [d, setD] = useState(1)
@@ -58,6 +62,23 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
               <h2 id="modal-title" className="text-2xl font-bold tracking-[-0.02em]">{repo.title}</h2>
               <p className="mt-1 text-muted">{pick(repo.tagline)}</p>
             </div>
+            <button
+              type="button"
+              onClick={() => {
+                const url = `${window.location.origin}${window.location.pathname}?project=${encodeURIComponent(repo.name)}`
+                navigator.clipboard?.writeText(url).catch(() => {})
+                sound.play('pop')
+                toast.show(t('linkCopied'), '🔗')
+              }}
+              aria-label={t('copyLink')}
+              title={t('copyLink')}
+              className="grid size-9 shrink-0 place-items-center rounded-md text-muted transition-colors hover:bg-s2 hover:text-fg"
+            >
+              <svg aria-hidden viewBox="0 0 16 16" className="size-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M6.5 9.5a3.5 3.5 0 0 0 5 0l2-2a3.5 3.5 0 0 0-5-5l-1 1" />
+                <path d="M9.5 6.5a3.5 3.5 0 0 0-5 0l-2 2a3.5 3.5 0 0 0 5 5l1-1" />
+              </svg>
+            </button>
             <button type="button" data-autofocus onClick={onClose} aria-label={t('close')}
               className="grid size-9 shrink-0 place-items-center rounded-md text-muted transition-colors hover:bg-s2 hover:text-fg">
               <svg aria-hidden viewBox="0 0 16 16" className="size-4" stroke="currentColor" strokeWidth="1.8"><path d="M4 4l8 8M12 4l-8 8" strokeLinecap="round" /></svg>
@@ -114,7 +135,7 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
                 <div>
                   <h3 className="text-muted">{t('latest')}</h3>
                   {repo.release ? (
-                    <p className="mt-1"><a href={repo.release.url} className="font-mono underline decoration-line-2 underline-offset-4 hover:decoration-fg">{repo.release.tag}</a>, {f.date(repo.release.date)}</p>
+                    <p className="mt-1"><a href={repo.release.url} target="_blank" rel="noopener noreferrer" className="font-mono underline decoration-line-2 underline-offset-4 hover:decoration-fg">{repo.release.tag}</a>, {f.date(repo.release.date)}</p>
                   ) : <p className="mt-1">{t('noRelease')}</p>}
                 </div>
                 <div>
@@ -132,9 +153,9 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
                   </ul>
                 </div>
                 <div className="flex flex-col gap-2 pt-1">
-                  <a href={repo.url} className="sheen flex items-center justify-center gap-2 rounded-full bg-ember px-4 py-2.5 font-semibold text-white transition-colors hover:bg-ember-2"><GithubIcon /> {t('viewCode')}</a>
-                  {repo.release && <a href={`${repo.url}/releases/latest`} className="rounded-full border border-line-2 px-4 py-2.5 text-center font-medium transition-colors hover:bg-s2">{t('download')}</a>}
-                  {repo.homepage?.includes('github.io') && <a href={repo.homepage} className="rounded-full border border-line-2 px-4 py-2.5 text-center font-medium transition-colors hover:bg-s2">{t('openSite')}</a>}
+                  <a href={repo.url} target="_blank" rel="noopener noreferrer" className="sheen flex items-center justify-center gap-2 rounded-full bg-ember px-4 py-2.5 font-semibold text-white transition-colors hover:bg-ember-2"><GithubIcon /> {t('viewCode')}</a>
+                  {repo.release && <a href={`${repo.url}/releases/latest`} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line-2 px-4 py-2.5 text-center font-medium transition-colors hover:bg-s2">{t('download')}</a>}
+                  {repo.homepage?.includes('github.io') && <a href={repo.homepage} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line-2 px-4 py-2.5 text-center font-medium transition-colors hover:bg-s2">{t('openSite')}</a>}
                 </div>
                 <p className="text-muted">{t('updated', { d: f.date(repo.pushedAt) })}</p>
               </aside>

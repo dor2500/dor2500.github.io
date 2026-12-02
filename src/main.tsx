@@ -15,16 +15,24 @@ import { Explorer } from './components/Explorer'
 import { Footer, Stack } from './components/Stack'
 import { ShowcaseStrip } from './components/ShowcaseStrip'
 import { FLAGSHIPS } from './data/curated'
-import type { Repo } from './data'
+import { bySlug, type Repo } from './data'
 
 const ProjectModal = lazy(() => import('./components/ProjectModal').then((m) => ({ default: m.ProjectModal })))
 const CommandPalette = lazy(() => import('./components/CommandPalette').then((m) => ({ default: m.CommandPalette })))
 const UniverseMap = lazy(() => import('./components/UniverseMap').then((m) => ({ default: m.UniverseMap })))
 const LiveTerminal = lazy(() => import('./components/LiveTerminal').then((m) => ({ default: m.LiveTerminal })))
 
+function initialProject(): { repo: Repo; morph: boolean } | null {
+  try {
+    const slug = new URLSearchParams(window.location.search).get('project')
+    if (slug && bySlug[slug] && !FLAGSHIPS.includes(slug as never)) return { repo: bySlug[slug], morph: false }
+  } catch {}
+  return null
+}
+
 function App() {
   const [platform, setPlatform] = useState<Platform | null>(null)
-  const [open, setOpen] = useState<{ repo: Repo; morph: boolean } | null>(null)
+  const [open, setOpen] = useState<{ repo: Repo; morph: boolean } | null>(initialProject)
   const [cmdOpen, setCmdOpen] = useState(false)
   const [termOpen, setTermOpen] = useState(false)
   const openCard = useCallback((repo: Repo) => setOpen({ repo, morph: true }), [])
@@ -38,6 +46,16 @@ function App() {
     setPlatform(p)
     document.getElementById('projects')?.scrollIntoView({ block: 'start' })
   }, [])
+
+  // Sync open project with ?project= query param for shareable deep links.
+  useEffect(() => {
+    try {
+      const url = new URL(window.location.href)
+      if (open) url.searchParams.set('project', open.repo.name)
+      else url.searchParams.delete('project')
+      window.history.replaceState(null, '', url.toString())
+    } catch {}
+  }, [open])
 
   // Global shortcuts: Cmd/Ctrl+K for Command Palette, backtick (`) for Live Terminal.
   useEffect(() => {

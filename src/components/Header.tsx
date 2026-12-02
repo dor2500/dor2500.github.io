@@ -67,7 +67,7 @@ export function Header({ onOpenCmd, onOpenTerm }: { onOpenCmd: () => void; onOpe
     <>
     <div aria-hidden className="h-16" />
     <header className="pointer-events-none fixed inset-x-0 top-0 z-40 px-4 pt-3 sm:px-6">
-      <a href="#main" className="pointer-events-auto sr-only rounded-md bg-ember px-3 py-2 font-semibold text-ink focus:not-sr-only focus:absolute focus:start-4 focus:top-3">{t('skip')}</a>
+      <a href="#main" className="pointer-events-auto sr-only rounded-md bg-ember px-3 py-2 font-semibold text-white focus:not-sr-only focus:absolute focus:start-4 focus:top-3">{t('skip')}</a>
       <div
         style={{
           background: scrolled ? 'var(--header-bg-scrolled)' : 'var(--header-bg)',

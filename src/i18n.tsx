@@ -92,6 +92,8 @@ const strings = {
   noRelease: { en: 'Source only, no release yet', he: 'קוד מקור בלבד, עדיין בלי גרסה' },
   updated: { en: 'Updated {d}', he: 'עודכן {d}' },
   openSite: { en: 'Open the live site', he: 'לאתר החי' },
+  copyLink: { en: 'Copy project link', he: 'העתקת קישור לפרויקט' },
+  linkCopied: { en: 'Project link copied', he: 'הקישור לפרויקט הועתק' },
   releases: { en: 'Releases', he: 'גרסאות' },
   prev: { en: 'Previous screenshot', he: 'צילום מסך קודם' },
   next: { en: 'Next screenshot', he: 'צילום מסך הבא' },
