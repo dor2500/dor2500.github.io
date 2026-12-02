@@ -80,6 +80,11 @@ export const CURATED: Record<string, Curated> = {
     tagline: { en: 'Israeli public transit, fast and without ads', he: 'תחבורה ציבורית בישראל, מהירה ובלי פרסומות' },
     platforms: ['android'], stack: ['Kotlin', 'Jetpack Compose', 'Material You', 'GTFS'],
   },
+  uptrack: {
+    category: 'android',
+    tagline: { en: 'Native Android update tracker built with Jetpack Compose and Material You', he: 'מעקב עדכונים מקורי לאנדרואיד ב-Jetpack Compose ו-Material You' },
+    platforms: ['android'], stack: ['Kotlin', 'Jetpack Compose', 'Material You'],
+  },
   'update-pulse': {
     category: 'android',
     tagline: { en: 'One feed for every app and service update you follow', he: 'פיד אחד לכל עדכוני האפליקציות והשירותים שאתם עוקבים אחריהם' },
@@ -103,6 +108,16 @@ export const CURATED: Record<string, Curated> = {
     mockup: { kind: 'phone-signal' },
   },
 
+  'ai-video-editor': {
+    category: 'windows', wide: true,
+    tagline: { en: 'Chat with Claude or Gemini to edit video projects across CapCut, Premiere, Resolve and more', he: 'צ׳אט עם Claude או Gemini לעריכת פרויקטי וידאו ב-CapCut, Premiere, Resolve ועוד' },
+    platforms: ['windows'], stack: ['C#', 'Python', 'Claude', 'Gemini'],
+  },
+  'media-organizer': {
+    category: 'windows',
+    tagline: { en: 'Sorts Windows photos and videos into YYYY/MM/DD.MM using EXIF metadata, with undo and Hebrew path support', he: 'מיון אוטומטי של תמונות וסרטונים ב-Windows לפי מטא-דאטה EXIF, עם ביטול פעולה ותמיכה בעברית' },
+    platforms: ['windows'], stack: ['Python', 'PowerShell', 'EXIF', 'CLI'],
+  },
   'home-rms': {
     category: 'windows', wide: true,
     tagline: { en: 'Remote management for the computers on your home network, only with consent', he: 'ניהול מרחוק של המחשבים ברשת הביתית, רק באישור המשתמש' },
@@ -158,6 +173,11 @@ export const CURATED: Record<string, Curated> = {
     platforms: ['windows'], stack: ['PowerShell'],
   },
 
+  'crossbridge-sync': {
+    category: 'desktop', wide: true,
+    tagline: { en: 'Cross-platform PC-to-PC file, browser profile and app migration over LAN or USB direct link', he: 'העברת קבצים, פרופילי דפדפן ותוכנות בין מחשבים (Windows/macOS/Linux) ברשת מקומית או USB ישיר' },
+    platforms: ['windows', 'macos', 'linux'], stack: ['TypeScript', 'Python', 'React', 'mDNS'],
+  },
   'drift-browser': {
     category: 'desktop', wide: true,
     tagline: { en: 'A Chromium browser with vertical tabs, spaces, split view and Glance', he: 'דפדפן Chromium עם לשוניות אנכיות, מרחבים, מסך מפוצל ו-Glance' },
@@ -180,6 +200,17 @@ export const CURATED: Record<string, Curated> = {
     mockup: { kind: 'player', title: 'YouTube Music' },
   },
 
+  'ai-dj-studio': {
+    category: 'web', wide: true,
+    tagline: { en: '100% local AI DJ remix and mashup studio with Web Audio DSP, FastAPI and Demucs stem separation', he: 'אולפן DJ מיקס ומאשאפ מבוסס AI מקומי עם Web Audio DSP, FastAPI והפרדת ערוצים ב-Demucs' },
+    platforms: ['web', 'windows'], stack: ['Python', 'FastAPI', 'Web Audio', 'Demucs'],
+  },
+  'burgers-il': {
+    category: 'web',
+    tagline: { en: 'A curated Israeli burger guide with reviewed and approved spots across the country', he: 'מדריך ההמבורגרים שעברו סקירה ואישור מאת BURGERS.IL ברחבי הארץ' },
+    platforms: ['web'], stack: ['JavaScript', 'HTML', 'CSS'],
+    mockup: { kind: 'phone-browser', url: 'burgers.il' },
+  },
   'tiktok-webos-tv': {
     category: 'web',
     tagline: { en: 'Phone-style 9:16 TikTok for LG Smart TVs, with a bundled webOS Node.js service and Magic Remote support', he: 'טיקטוק אנכי 9:16 בסגנון טלפון לטלוויזיות LG חכמות, עם שירות Node.js מובנה ותמיכה בשלט החכם' },
@@ -201,6 +232,12 @@ export const CURATED: Record<string, Curated> = {
     platforms: ['web'], stack: ['JavaScript', 'PWA'],
   },
 
+  'retro-arcade-il': {
+    category: 'games',
+    tagline: { en: 'Nostalgic Hebrew retro arcade site with classic 90s and 2000s childhood games in the browser', he: 'אתר ארקייד נוסטלגי בעברית עם משחקי הילדות הקלאסיים של שנות ה-90 וה-2000 בדפדפן' },
+    platforms: ['web'], stack: ['JavaScript', 'HTML', 'CSS'],
+    mockup: { kind: 'dashboard', title: 'Retro Arcade IL' },
+  },
   'minesweeper-ultra-4k': {
     category: 'games',
     tagline: { en: 'Minesweeper rebuilt in 4K vector graphics, with an AI solver and six themes', he: 'שולה המוקשים בגרפיקה וקטורית 4K, עם פותר AI ושש ערכות נושא' },
@@ -232,6 +269,16 @@ export const CURATED: Record<string, Curated> = {
     platforms: ['webos'], stack: ['HTML', 'webOS SDK'],
   },
 
+  'adguard-plus': {
+    category: 'bots', wide: true,
+    tagline: { en: 'Modern dark/light theme, AI assistant, self-repair and full Hebrew RTL UI for AdGuard Home', he: 'ערכת עיצוב מודרנית, עוזר AI, תיקון עצמי ותרגום מלא לעברית (RTL) עבור AdGuard Home' },
+    platforms: ['linux', 'windows'], stack: ['Python', 'JavaScript', 'CSS'],
+  },
+  'pihole-plus': {
+    category: 'bots', wide: true,
+    tagline: { en: 'Modern theme, AI assistant and self-repair for Pi-hole v6, with full Hebrew RTL translation', he: 'עיצוב מודרני, עוזר AI ותיקון עצמי לממשק Pi-hole v6, עם תרגום מלא לעברית (RTL)' },
+    platforms: ['linux'], stack: ['Python', 'JavaScript', 'CSS'],
+  },
   'OmniBlock-DNS': {
     category: 'bots',
     tagline: { en: 'A self-hosted DNS ad blocker in the spirit of Pi-hole and AdGuard Home', he: 'חוסם פרסומות ב-DNS לאירוח עצמי, ברוח Pi-hole ו-AdGuard Home' },

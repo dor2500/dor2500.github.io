@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-23T18:41:27.475Z",
+ "generatedAt": "2026-12-02T15:13:26.136Z",
  "profile": {
   "login": "dor2500",
   "url": "https://github.com/dor2500",
   "avatar": "https://avatars.githubusercontent.com/u/50528935?v=4",
-  "followers": 6,
+  "followers": 7,
   "since": "2019-05-11T19:08:34Z"
  },
  "repos": [
@@ -59,6 +59,175 @@
      "src": "/shots/AdBlockVPN/02.webp",
      "w": 460,
      "h": 1024
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "adguard-plus",
+   "description": "Modern dark/light theme, AI assistant, self-repair, and full Hebrew (RTL) translation for AdGuard Home",
+   "url": "https://github.com/dor2500/adguard-plus",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-11-28T15:44:23Z",
+   "createdAt": "2026-11-28T15:44:06Z",
+   "languages": {
+    "Python": 42261,
+    "JavaScript": 26722,
+    "CSS": 12331,
+    "Shell": 5444
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "AdGuard Home Plus v1.0.0",
+    "date": "2026-11-28T15:44:43Z",
+    "url": "https://github.com/dor2500/adguard-plus/releases/tag/v1.0.0",
+    "assets": 7
+   },
+   "readme": {
+    "summary": "AdGuard Home Plus sits transparently in front of the stock AdGuard Home web interface via a lightweight zero-dependency Python reverse proxy. Nothing about how AdGuard Home filters DNS changes, your login stays the same, and AdGuard Home auto-updates never overwrite it.",
+    "bullets": [
+     "🎨 Modern theme: dark and light modes, Heebo typography, glassmorphic header, rounded cards, gradient stat tiles, and a mobile-friendly layout.",
+     "🌐 Hebrew or English: full right-to-left (RTL) Hebrew translation of the AdGuard Home interface, switchable in one click.",
+     "🤖 AI assistant: ask \"why doesn't this site load?\", \"which device is most active today?\", or \"anything suspicious today?\". Inspects live AdGuard Home stats, query log, and filte…",
+     "🩺 Diagnostics & self-repair: monitors AdGuard Home status, DNS resolution, filter list freshness, disk space, and memory, and safely restarts stopped services or refreshes stal…",
+     "🔍 Why is it blocked?: queries AdGuard Home's native /control/filtering/checkhost endpoint, identifies the category (Ads & tracking, Malware, Smart-TV telemetry, Social, etc.) a…",
+     "📱 Home devices: lists all configured & auto-discovered clients with vendor info, one-click cut-off (via AdGuard Home access list), and homework/focus status.",
+     "🛡️ Security score (0–100): evaluates protection status, DNSSEC, active filter lists, rate limiting, and encrypted upstream DNS (DoH/DoT).",
+     "💾 Automatic backups: backs up AdGuardHome.yaml and all AdGuard Plus configs to /var/backups/adguard-plus."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/adguard-plus/00.webp",
+     "w": 1400,
+     "h": 992
+    },
+    {
+     "src": "/shots/adguard-plus/01.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/adguard-plus/02.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/adguard-plus/03.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/adguard-plus/04.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/adguard-plus/05.webp",
+     "w": 1400,
+     "h": 875
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "ai-dj-studio",
+   "description": "100% Local AI DJ Remix & Mashup Studio (Browser Web Audio DSP + Python FastAPI + Demucs)",
+   "url": "https://github.com/dor2500/ai-dj-studio",
+   "homepage": "https://dor2500.github.io/ai-dj-studio/",
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-11-26T16:50:03Z",
+   "createdAt": "2026-11-26T15:45:42Z",
+   "languages": {
+    "Python": 54223,
+    "JavaScript": 33347,
+    "CSS": 14451,
+    "HTML": 9213,
+    "Batchfile": 1342,
+    "Inno Setup": 1272
+   },
+   "release": null,
+   "readme": {
+    "summary": "Then open http://127.0.0.1:8765 in your browser, or click Mobile QR to scan and control from your phone over local Wi-Fi.",
+    "bullets": [
+     "Works Anywhere (Browser DSP Mode): Open https://dor2500.github.io/ai-dj-studio/ from any computer or phone. Uses 100% client-side Web Audio API DSP (frontend/webdsp.js) to analy…",
+     "Full Desktop Studio Mode (Python + Demucs + YouTube): Run locally on Windows for neural Demucs (htdemucs) 4-stem separation (Vocals, Drums, Bass, Other), Camelot Wheel harmonic …",
+     "Multi-Track Crate (1–10 Tracks): Upload MP3, WAV, FLAC, or OGG files simultaneously.",
+     "6 Curated DJ Style Presets:",
+     "Club / House Remix (127 BPM, 4/4 kick reinforcement, filter sweeps & drop risers)",
+     "Drum & Bass / Jungle Flip (172 BPM, pitch-preserved stretch, breakbeat overlay & sub-bass boost)",
+     "Lo-Fi / Chillhop Remix (80 BPM, slowdown, vinyl crackle, warm low-pass EQ & stereo reverb)",
+     "Festival Mashup (Auto-DJ) (128 BPM, Camelot key-matched pitch shifting, beat-synced stem swapping & crossfades)"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/ai-dj-studio/00.webp",
+     "w": 1376,
+     "h": 768
+    },
+    {
+     "src": "/shots/ai-dj-studio/01.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/ai-dj-studio/02.webp",
+     "w": 390,
+     "h": 844
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "ai-video-editor",
+   "description": "Chat with AI (Claude / Gemini) to edit your video project in CapCut, Shotcut, OpenShot, Premiere, Resolve, Final Cut, Kdenlive and more",
+   "url": "https://github.com/dor2500/ai-video-editor",
+   "homepage": "https://github.com/dor2500/ai-video-editor/releases/latest",
+   "language": "C#",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-11-25T19:08:45Z",
+   "createdAt": "2026-11-24T20:14:11Z",
+   "languages": {
+    "C#": 408185,
+    "JavaScript": 135047,
+    "Python": 88595,
+    "HTML": 46550,
+    "CSS": 39819,
+    "PowerShell": 1978
+   },
+   "release": {
+    "tag": "v2.8.0",
+    "name": "AI Video Editor v2.8.0",
+    "date": "2026-11-25T19:08:46Z",
+    "url": "https://github.com/dor2500/ai-video-editor/releases/tag/v2.8.0",
+    "assets": 3
+   },
+   "readme": {
+    "summary": "Chat with an AI that edits your video project for you: \"take all the photos from this folder, 4 seconds each, slow zoom, fade transitions, and put the song from Downloads under the whole thing\".",
+    "bullets": [
+     "תמיכה ישירה מלאה ב-TechSmith Camtasia (.tscproj): פתיחה, שמירה, זיהוי אוטומטי של Camtasia בווינדוס, חיפוש פרויקטים בתיקיית Documents\\Camtasia ועריכה ישירה של מסלולים, Callouts, …",
+     "ממשק שמשתנה אוטומטית לפי התוכנה הנבחרת: בוחר תוכנה מהיר בסרגל העליון שמחליף בזמן אמת את עיצוב הסביבה בהתאם לתוכנת העריכה — כולל מצב Camtasia ייעודי (סרגל כלים אנכי משמאל עם Anno…",
+     "כפתור עדכון קבוע, הורדה מיוטיוב ורינדור Markdown בצ'אט (מ-v2.7.0): כפתור גרסה ועדכונים קבוע בסרגל העליון עם הורדה והתקנה בלחיצה מ-GitHub Releases, הורדת שירים/סרטונים מיוטיוב בצ…",
+     "מראה CapCut Desktop וגרירה ושחרור מלאה (מ-v2.2.0–v2.6.0): סרגל 10 לשוניות, אזור Overlay פתוח, כרטיס Cover, סרגל זום לוגריתמי, גרירה מספריית המדיה ומ-Windows Explorer, תיקיות/קבצ…"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/ai-video-editor/00.webp",
+     "w": 1400,
+     "h": 849
+    },
+    {
+     "src": "/shots/ai-video-editor/01.webp",
+     "w": 1400,
+     "h": 849
     }
    ],
    "videos": []
@@ -171,6 +340,40 @@
    "videos": []
   },
   {
+   "name": "burgers-il",
+   "description": "מדריך ההמבורגרים שעברו סקירה ואישור מאת BURGERS.IL 🍔",
+   "url": "https://github.com/dor2500/burgers-il",
+   "homepage": "https://dor2500.github.io/burgers-il/",
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-11-27T13:45:21Z",
+   "createdAt": "2026-11-26T17:29:45Z",
+   "languages": {
+    "JavaScript": 261272,
+    "CSS": 86554,
+    "HTML": 27538,
+    "Python": 13726,
+    "Shell": 458
+   },
+   "release": null,
+   "readme": {
+    "summary": "כל הסרטונים של @burgers.il במקום אחד: אתר סטטי מהיר ורספונסיבי שמוכן לפריסה ב-GitHub Pages. כל כרטיס פותח את הסרטון עם טיזר פתיחה של כמה שניות (נחתך בסוף משפט, לא באמצע מילה), ואת ההמשך המלא רואים באינסטגרם.",
+    "bullets": [
+     "כל הרילס של הערוץ: כרטיס לכל סרטון, מהחדש לישן, עם שם המקום, עיר, תאריך, צפיות ולייקים.",
+     "חיפוש שבודק גם את תוכן הסרטונים: מחפש בשם, בעיר, בכיתוב המלא ובמה שנאמר בסרטון (תמלול קולי), ומציג את הקטע שבו נמצאה ההתאמה.",
+     "הכי נצפים: הטופ 10 של הערוץ לפי צפיות.",
+     "בורגר-בוט 💬: צ׳אט שרץ כולו בדפדפן, בלי מודל AI ובלי מפתחות.",
+     "עונה על שאלות על העמוד (מי, כמה, הסדרה, התחרות, מפגשים) ועל המבורגרים (מידות עשייה, סמאש, גבינות, כשרות…).",
+     "ממליץ על מקומות מתוך הסרטונים של הערוץ, וזוכר את המקום מהשאלה הקודמת.",
+     "על ״מה אתה חושב על X?״ הוא מוצא את הסרטונים של המקום ומסכם מה נאמר בהם: הרושם, השורה התחתונה, מה הוזמן, המחיר וציטוטים.",
+     "כשאין תשובה אצל BURGERS.IL הוא מחפש ב-OpenStreetMap ובוויקיפדיה, ומסמן בבירור: ״מידע זה לא אומת על ידי חבר המושבעים של הבורגריסטים״."
+    ]
+   },
+   "images": [],
+   "videos": []
+  },
+  {
    "name": "ci3-hebrew-4k",
    "description": null,
    "url": "https://github.com/dor2500/ci3-hebrew-4k",
@@ -254,6 +457,62 @@
      "src": "/shots/Command-Library-CMD-Terminal-/00.webp",
      "w": 1024,
      "h": 601
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "crossbridge-sync",
+   "description": null,
+   "url": "https://github.com/dor2500/crossbridge-sync",
+   "homepage": null,
+   "language": "TypeScript",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-01T15:45:37Z",
+   "createdAt": "2026-12-01T15:44:55Z",
+   "languages": {
+    "TypeScript": 86780,
+    "Python": 5352,
+    "JavaScript": 4767,
+    "CSS": 475,
+    "HTML": 445
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "CrossBridge Sync v1.0.0",
+    "date": "2026-12-01T15:45:37Z",
+    "url": "https://github.com/dor2500/crossbridge-sync/releases/tag/v1.0.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "",
+    "bullets": [
+     "Zero-Config LAN Discovery (mDNS / UDP): Automatically discovers CrossBridge peers on your local network and displays hostname, OS, IPv4, and transport badge.",
+     "Manual Direct IP + 6-Digit PIN Pairing: Connect directly by IP & port (192.168.1.50:45450) with a 6-digit PIN handshake.",
+     "USB Direct Link & Offline USB Staging:",
+     "Automatically detects USB Ethernet / RNDIS / NCM bridge interfaces (169.254.x.x link-local or 192.168.x.x USB NICs) and prioritizes direct high-speed binding.",
+     "Includes USB Storage Staging Export/Import with a SHA-256 migration-manifest.json fallback for standard flash drives or external SSDs.",
+     "High-Throughput Chunked Transfer Engine: Streams files in 256 KB chunks over TCP with pause/resume/cancel, live speed (MB/s), ETA telemetry, and per-file SHA-256 checksum verifi…",
+     "Intelligent Software & Cross-OS Equivalent Mapping:",
+     "Scans installed software (Windows Registry Uninstall keys, macOS /Applications, Linux dpkg)."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/crossbridge-sync/00.webp",
+     "w": 1280,
+     "h": 640
+    },
+    {
+     "src": "/shots/crossbridge-sync/01.webp",
+     "w": 1400,
+     "h": 839
+    },
+    {
+     "src": "/shots/crossbridge-sync/02.webp",
+     "w": 1400,
+     "h": 839
     }
    ],
    "videos": []
@@ -374,10 +633,10 @@
    "language": "TypeScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-23T18:32:22Z",
+   "pushedAt": "2026-11-23T18:41:50Z",
    "createdAt": "2026-11-21T14:05:38Z",
    "languages": {
-    "TypeScript": 175421,
+    "TypeScript": 206879,
     "CSS": 18099,
     "JavaScript": 7681,
     "HTML": 1523,
@@ -634,10 +893,10 @@
    "language": "C#",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-21T20:56:04Z",
+   "pushedAt": "2026-11-28T22:07:49Z",
    "createdAt": "2026-11-15T19:18:38Z",
    "languages": {
-    "C#": 1764488,
+    "C#": 1795477,
     "JavaScript": 52974,
     "PowerShell": 33568,
     "CSS": 14522,
@@ -646,11 +905,11 @@
     "HTML": 687
    },
    "release": {
-    "tag": "v2.5.0",
-    "name": "Home RMS v2.5.0 — Cross-Platform Linux & macOS Controller Console",
-    "date": "2026-11-21T21:00:44Z",
-    "url": "https://github.com/dor2500/home-rms/releases/tag/v2.5.0",
-    "assets": 22
+    "tag": "v2.9.0",
+    "name": "Home RMS v2.9.0 — Rebuilt Sidebar, Cleaner Header & AI Chat UI",
+    "date": "2026-11-28T22:02:15Z",
+    "url": "https://github.com/dor2500/home-rms/releases/tag/v2.9.0",
+    "assets": 7
    },
    "readme": {
     "summary": "Home RMS — Consent-Based LAN Remote Management System (.NET 9)",
@@ -767,8 +1026,8 @@
    "description": "ישראל TV+ – ערוצי טלוויזיה ורדיו ישראליים בשידור חי ללוח LG/סמסונג/Android TV, אנדרואיד, Windows, Mac/Linux, דפדפן ו-Stremio, עם דיבוב לעברית",
    "url": "https://github.com/dor2500/israel-tv-plus",
    "homepage": "https://dor2500.github.io/israel-tv-plus/",
-   "language": "Kotlin",
-   "stars": 9,
+   "language": "JavaScript",
+   "stars": 10,
    "topics": [
     "android-tv",
     "hebrew",
@@ -781,29 +1040,29 @@
     "tizen",
     "webos"
    ],
-   "pushedAt": "2026-11-23T18:32:49Z",
+   "pushedAt": "2026-12-02T14:15:51Z",
    "createdAt": "2026-10-23T08:32:40Z",
    "languages": {
-    "Kotlin": 827716,
-    "Python": 812771,
-    "JavaScript": 705146,
-    "CSS": 246933,
+    "JavaScript": 1270910,
+    "Kotlin": 972390,
+    "Python": 828133,
+    "CSS": 277192,
+    "PowerShell": 113151,
     "HTML": 66853,
-    "Java": 36260,
-    "PowerShell": 8165,
-    "C#": 7996,
+    "Java": 38900,
+    "C#": 9132,
     "Swift": 4276,
     "Shell": 4057,
-    "Inno Setup": 1750,
+    "Inno Setup": 1732,
     "Dockerfile": 556,
-    "Batchfile": 300,
+    "Batchfile": 491,
     "TypeScript": 266
    },
    "release": {
-    "tag": "v4.8.91",
-    "name": "Israel TV+ v4.8.91 - WOW TV Modes (CRT 90s, News Ticker, Ambience, Telemetry HUD & Stealth)",
-    "date": "2026-11-23T18:33:13Z",
-    "url": "https://github.com/dor2500/israel-tv-plus/releases/tag/v4.8.91",
+    "tag": "v4.8.107",
+    "name": "Israel TV+ v4.8.107",
+    "date": "2026-12-02T14:16:16Z",
+    "url": "https://github.com/dor2500/israel-tv-plus/releases/tag/v4.8.107",
     "assets": 11
    },
    "readme": {
@@ -912,31 +1171,32 @@
     "tonejs",
     "windows"
    ],
-   "pushedAt": "2026-11-23T18:40:50Z",
+   "pushedAt": "2026-11-29T22:05:40Z",
    "createdAt": "2026-11-23T18:17:10Z",
    "languages": {
-    "TypeScript": 49867,
-    "CSS": 13771,
-    "HTML": 591
+    "TypeScript": 192133,
+    "CSS": 37948,
+    "Java": 1290,
+    "HTML": 614
    },
    "release": {
-    "tag": "v0.2.0",
-    "name": "קלידים 0.2.0 – המורה",
-    "date": "2026-11-23T18:40:50Z",
-    "url": "https://github.com/dor2500/klidim/releases/tag/v0.2.0",
-    "assets": 2
+    "tag": "v1.0.3",
+    "name": "קלידים 1.0.3 · מצב ארקייד, המרת MP3 מהירה ו-2 שירים חדשים",
+    "date": "2026-11-29T22:05:40Z",
+    "url": "https://github.com/dor2500/klidim/releases/tag/v1.0.3",
+    "assets": 3
    },
    "readme": {
     "summary": "כל שורה במקלדת היא סולם שעולה משמאל לימין ומתחילה ב\"דו\". כל שורה גבוהה באוקטבה מהשורה שמתחתיה:",
     "bullets": [
-     "🎓 מורה אישי – שיעורים שלב אחרי שלב. השיר מחכה לכם בכל צליל, הקליד הבא מהבהב בצהוב, המורה מתקן טעויות, מפרגן על רצפים ונותן ציון וכוכבים בסוף.",
-     "🎻 7 כלי נגינה – פסנתר כנף, פסנתר חשמלי, אורגן, כלי קשת, צ'מבלו, תיבת נגינה וסינתיסייזר.",
-     "🎚️ אפקטים – הד (ריוורב), השהייה (אקו) עם שלושה זמנים, ובהירות הצליל.",
-     "🎹 נגינה מהמקלדת של המחשב – כל שורה במקלדת היא סולם, בדיוק לפי סדר המקשים. Shift מנגן את הקליד השחור.",
-     "🎼 צליל פסנתר אמיתי – הקלטות של פסנתר כנף (Salamander Grand Piano), עם דוושת הדהוד.",
-     "🌧️ תווים נופלים – פותחים קובץ MIDI ורואים את התווים יורדים אל הקלידים, בצבע שונה לכל יד.",
-     "🐢 תרגול בקצב שלכם – מהירות 50%, 75%, 100% או 125%, קפיצה לכל מקום בשיר, והשתקה של יד אחת כדי לנגן אותה בעצמכם.",
-     "🔴 הקלטה – מקליטים מה שניגנתם, מנגנים בחזרה ושומרים כקובץ MIDI."
+     "🎧 המרת MP3 / אודיו ל-MIDI – מעלים קובץ MP3 (או WAV/OGG/M4A) או גוררים לחלון, והתוכנה מנתחת את הצלילים וממירה לשיר MIDI שאפשר לנגן, לתרגל עם המורה ולשמור כ-.mid.",
+     "🤖 סטודיו AI (מלחין + אלתור משותף) – יוצר יצירות מקוריות בשתי ידיים (קלאסי, ג׳אז, פופ, חיג׳אז וקולנועי) או מאלתר איתכם בתור־אחר־תור (\"תור ה-AI\").",
+     "🔄 בדיקת עדכונים מובנית – כפתור עדכונים בסרגל העליון שבודק גרסאות חדשות מול GitHub Releases.",
+     "🎓 מורה אישי – 10 שיעורים שלב אחרי שלב. השיר מחכה לכם בכל צליל, הקליד הבא מהבהב בצהוב, המורה מתקן טעויות, מפרגן על רצפים ונותן ציון וכוכבים בסוף.",
+     "🎙️ סמפלר אישי מהקלטה / מיקרופון – מעלים הקלטה של מישהו (או מקליטים ישר במיקרופון) ומנגנים את הקול או הצליל שלו מלודית על כל 88 הקלידים!",
+     "🎻 14 כלי נגינה + שכבת צליל שנייה (Dual Layer) – פסנתר כנף, פסנתר חשמלי, אורגן, כלי קשת, צ'מבלו, תיבת נגינה, סינתיסייזר, פד חלומי, מרימבה, בס אנלוגי, גיטרה אקוסטית, כלי נשיפה, ח…",
+     "🎚️ אפקטים וגל קול חי – הד (ריוורב), השהייה (אקו) עם שלושה זמנים, בהירות הצליל, וספקטרום גל קול חי על הבמה.",
+     "🎼 זיהוי אקורדים והדגשת סולמות – מציג בזמן אמת את האקורד שאתם מנגנים (כולל היפוכים), ומדגיש סולמות על הקלידים (מז'ור, מינור, פנטטוני, בלוז וחיג'אז)."
     ]
    },
    "images": [
@@ -968,7 +1228,55 @@
     {
      "src": "/shots/klidim/05.webp",
      "w": 1400,
-     "h": 875
+     "h": 868
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "media-organizer",
+   "description": "Windows photo & video organizer: sorts media into YYYY/MM/DD.MM using EXIF/video metadata, filename and filesystem dates. Dark GUI + CLI, Hebrew/Unicode paths, collision-safe, undo.",
+   "url": "https://github.com/dor2500/media-organizer",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-11-23T21:49:37Z",
+   "createdAt": "2026-11-23T20:21:31Z",
+   "languages": {
+    "Python": 112505,
+    "PowerShell": 3108,
+    "Shell": 2495
+   },
+   "release": {
+    "tag": "v1.2.7",
+    "name": "Media Organizer v1.2.7",
+    "date": "2026-11-23T21:52:42Z",
+    "url": "https://github.com/dor2500/media-organizer/releases/tag/v1.2.7",
+    "assets": 4
+   },
+   "readme": {
+    "summary": "A cross-platform (Windows, macOS, Linux) desktop app and command-line tool for sorting photos and videos into a clean YYYY / MM / DD.MM.ext library — with multi-folder scanning, offline AI person / face search, and one-click GitHub Release updates.",
+    "bullets": [
+     "Paste-and-go dark-mode GUI + scriptable CLI, built for Windows, macOS, and Linux.",
+     "In-app Auto-Updater (🔄 בדוק עדכונים): checks GitHub Releases for newer versions, shows release notes, and downloads/installs updates directly.",
+     "Multi-folder scanning & custom destination: paste one or more source folder paths (one per line) and choose/paste the exact destination folder where all organized files will be …",
+     "AI Person / Face Search (optional, 100% offline): upload a reference photo of someone (--person in CLI or העלה תמונת אדם in GUI). Uses bundled OpenCV YuNet + SFace ONNX models t…",
+     "Smart date detection with strict fallback priority:",
+     "Same-date collisions: 01.02.jpg, 01.02-2.jpg, 01.02-3.jpg, … in deterministic order.",
+     "Duplicates & safety: SHA-256 duplicate detection, copy-by-default with checksum verification, never overwrites, CSV/text reports in organizerlogs/, and one-click Undo."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/media-organizer/00.webp",
+     "w": 1400,
+     "h": 994
+    },
+    {
+     "src": "/shots/media-organizer/01.webp",
+     "w": 851,
+     "h": 1400
     }
    ],
    "videos": []
@@ -1152,6 +1460,77 @@
    "videos": []
   },
   {
+   "name": "pihole-plus",
+   "description": "Modern theme, AI assistant and self-repair for the Pi-hole v6 web interface, with full Hebrew (RTL) translation",
+   "url": "https://github.com/dor2500/pihole-plus",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [
+    "ai-assistant",
+    "hebrew",
+    "pi-hole",
+    "pihole",
+    "rtl"
+   ],
+   "pushedAt": "2026-11-28T23:56:28Z",
+   "createdAt": "2026-11-28T03:42:26Z",
+   "languages": {
+    "Python": 138220,
+    "JavaScript": 125610,
+    "CSS": 66563,
+    "Shell": 8306,
+    "Answer Set Programming": 3375
+   },
+   "release": null,
+   "readme": {
+    "summary": "Pi-hole Plus sits on top of the stock Pi-hole admin interface. Nothing about how Pi-hole blocks changes. You log in the same way, and it adds a new theme, new tools and an AI assistant that works with your real Pi-hole data. It re-applies itself automatically after Pi-hole updates.",
+    "bullets": [
+     "🎨 Modern theme: dark and light modes, the Heebo font, rounded cards, gradient stat tiles and a phone-friendly layout.",
+     "🌐 Hebrew or English: a full right-to-left Hebrew translation of the Pi-hole interface, switchable with one click in the top bar.",
+     "🤖 AI assistant: ask \"why doesn't this site load?\", \"which device is the most active?\" or \"anything suspicious today?\". It looks up live data from your Pi-hole (queries, lists, …",
+     "🩺 Diagnostics & self-repair: every 10 minutes it checks DNS resolution, services, blocklist age, disk space, memory, the clock, failed system units and Pi-hole's own diagnosis …",
+     "🔍 Why is it blocked?: tells you whether a site is really blocked right now. It asks Pi-hole the way a device does and reads what happened to each device. If it is blocked, it g…",
+     "🔐 Face ID / fingerprint login: log in from your phone with a passkey instead of the password. The phone verifies you, the server checks the signature, and no password is stored…",
+     "📲 Phone notifications: free push messages through the ntfy app (no account): a new device joined, the internet dropped or came back, a self-repair ran, an update finished, plus…",
+     "⏱️ Allow for a while: open a blocked site for 10 minutes or an hour (from Why is it blocked? or a device's details). It goes back to exactly how it was by itself, including your…"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/pihole-plus/00.webp",
+     "w": 1400,
+     "h": 1206
+    },
+    {
+     "src": "/shots/pihole-plus/01.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/pihole-plus/02.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/pihole-plus/03.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/pihole-plus/04.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/pihole-plus/05.webp",
+     "w": 1400,
+     "h": 875
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "pulse-speed",
    "description": "Pulse: a modern Material You internet speed test for Android",
    "url": "https://github.com/dor2500/pulse-speed",
@@ -1170,10 +1549,10 @@
     "speed-test",
     "speedtest"
    ],
-   "pushedAt": "2026-11-16T21:35:22Z",
+   "pushedAt": "2026-12-01T16:46:42Z",
    "createdAt": "2026-11-08T06:11:04Z",
    "languages": {
-    "Kotlin": 443422,
+    "Kotlin": 476708,
     "JavaScript": 41371,
     "Python": 29638,
     "CSS": 12195,
@@ -1182,10 +1561,10 @@
     "Shell": 960
    },
    "release": {
-    "tag": "v1.10.1",
-    "name": "Pulse v1.10.1",
-    "date": "2026-11-16T21:35:22Z",
-    "url": "https://github.com/dor2500/pulse-speed/releases/tag/v1.10.1",
+    "tag": "v1.10.4",
+    "name": "Pulse v1.10.4",
+    "date": "2026-12-01T16:46:42Z",
+    "url": "https://github.com/dor2500/pulse-speed/releases/tag/v1.10.4",
     "assets": 2
    },
    "readme": {
@@ -1273,6 +1652,36 @@
      "h": 512
     }
    ],
+   "videos": []
+  },
+  {
+   "name": "retro-arcade-il",
+   "description": "אתר ארקייד נוסטלגי עם משחקי הילדות הקלאסיים של שנות ה-90 וה-2000",
+   "url": "https://github.com/dor2500/retro-arcade-il",
+   "homepage": null,
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-11-28T22:06:33Z",
+   "createdAt": "2026-11-28T22:02:43Z",
+   "languages": {
+    "JavaScript": 88557,
+    "CSS": 17396,
+    "HTML": 10109
+   },
+   "release": null,
+   "readme": {
+    "summary": "אתר רטרו ארקייד בעברית המרכז את המשחקים הקלאסיים והאהובים משנות ה-90 וה-2000, ישירות בדפדפן וללא תלות חיצונית.",
+    "bullets": [
+     "סינון לפי קטגוריות (ארקייד, פעולה ויריות, פאזל וחשיבה, שנות ה-90, שנות ה-2000, מועדפים)",
+     "חיפוש מהיר בעברית ובאנגלית",
+     "שמירת שיאים ומועדפים ב-localStorage",
+     "אפקטי סאונד 8-ביט מובנים (Web Audio API) + כפתור השתקה",
+     "מצב מסך CRT רטרו",
+     "פקדי מגע מובנים למובייל"
+    ]
+   },
+   "images": [],
    "videos": []
   },
   {
@@ -1586,16 +1995,16 @@
    "language": "Kotlin",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-23T13:02:09Z",
+   "pushedAt": "2026-11-24T06:52:33Z",
    "createdAt": "2026-11-20T08:07:59Z",
    "languages": {
-    "Kotlin": 253889
+    "Kotlin": 265024
    },
    "release": {
-    "tag": "v1.7.0",
-    "name": "UpTrack v1.7.0",
-    "date": "2026-11-23T13:00:42Z",
-    "url": "https://github.com/dor2500/uptrack/releases/tag/v1.7.0",
+    "tag": "v1.7.3",
+    "name": "UpTrack v1.7.3",
+    "date": "2026-11-24T06:56:58Z",
+    "url": "https://github.com/dor2500/uptrack/releases/tag/v1.7.3",
     "assets": 1
    },
    "readme": {

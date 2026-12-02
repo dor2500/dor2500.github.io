@@ -22,7 +22,10 @@ const TITLES: Record<string, string> = {
   'update-pulse': 'UpdatePulse', tafnit: 'Tafnit', botwave: 'BotWave', 'cs-remastered': 'CS Remastered',
   'webos-tv-games': 'webOS TV Arcade', AdBlockVPN: 'AdBlock VPN', NovaBrowser: 'Nova Browser',
   'antigravity-remote': 'Antigravity Remote', 'tiktok-webos-tv': 'TikTok for LG webOS',
-  klidim: 'Klidim',
+  klidim: 'Klidim', 'crossbridge-sync': 'CrossBridge Sync', 'pihole-plus': 'Pi-hole Plus',
+  'adguard-plus': 'AdGuard Plus', 'ai-dj-studio': 'AI DJ Studio', 'ai-video-editor': 'AI Video Editor',
+  'media-organizer': 'Media Organizer', uptrack: 'UpTrack', 'retro-arcade-il': 'Retro Arcade IL',
+  'burgers-il': 'Burgers IL',
 }
 
 export const repos: Repo[] = raw.repos
