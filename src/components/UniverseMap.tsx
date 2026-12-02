@@ -88,7 +88,7 @@ export function UniverseMap({ onOpen }: { onOpen: (r: Repo) => void }) {
               {lang === 'he' ? 'מפת פרויקטים אינטראקטיבית' : 'INTERACTIVE PROJECT GALAXY'}
             </p>
             <TuneIn id="universe-title" className="mt-2 text-[clamp(2.2rem,5vw,3.8rem)] font-bold leading-[1.02] tracking-[-0.035em]">
-              {lang === 'he' ? 'היקום של כל 35 האפליקציות.' : 'Every app, connected.'}
+              {lang === 'he' ? `היקום של כל ${repos.length} האפליקציות.` : 'Every app, connected.'}
             </TuneIn>
             <p className="mt-2 max-w-[54ch] text-base text-muted">
               {lang === 'he'

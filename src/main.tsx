@@ -1,4 +1,4 @@
-import { StrictMode, useCallback, useEffect, useState } from 'react'
+import { StrictMode, Suspense, lazy, useCallback, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { MotionConfig } from 'motion/react'
 import './index.css'
@@ -13,13 +13,14 @@ import { Flagships } from './components/Flagships'
 import { Statement } from './components/Statement'
 import { Explorer } from './components/Explorer'
 import { Footer, Stack } from './components/Stack'
-import { ProjectModal } from './components/ProjectModal'
-import { CommandPalette } from './components/CommandPalette'
 import { ShowcaseStrip } from './components/ShowcaseStrip'
-import { UniverseMap } from './components/UniverseMap'
-import { LiveTerminal } from './components/LiveTerminal'
 import { FLAGSHIPS } from './data/curated'
 import type { Repo } from './data'
+
+const ProjectModal = lazy(() => import('./components/ProjectModal').then((m) => ({ default: m.ProjectModal })))
+const CommandPalette = lazy(() => import('./components/CommandPalette').then((m) => ({ default: m.CommandPalette })))
+const UniverseMap = lazy(() => import('./components/UniverseMap').then((m) => ({ default: m.UniverseMap })))
+const LiveTerminal = lazy(() => import('./components/LiveTerminal').then((m) => ({ default: m.LiveTerminal })))
 
 function App() {
   const [platform, setPlatform] = useState<Platform | null>(null)
@@ -64,13 +65,17 @@ function App() {
         <Statement />
         <Flagships />
         <Explorer platform={platform} setPlatform={setPlatform} onOpen={openCard} onOpenCmd={() => setCmdOpen(true)} />
-        <UniverseMap onOpen={openFromTv} />
+        <Suspense fallback={null}>
+          <UniverseMap onOpen={openFromTv} />
+        </Suspense>
         <Stack />
       </main>
       <Footer />
-      <ProjectModal repo={open?.repo ?? null} morph={open?.morph ?? false} onClose={close} />
-      <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} onSelect={openFromTv} />
-      <LiveTerminal open={termOpen} onClose={() => setTermOpen(false)} onOpenRepo={openFromTv} />
+      <Suspense fallback={null}>
+        <ProjectModal repo={open?.repo ?? null} morph={open?.morph ?? false} onClose={close} />
+        <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} onSelect={openFromTv} />
+        <LiveTerminal open={termOpen} onClose={() => setTermOpen(false)} onOpenRepo={openFromTv} />
+      </Suspense>
     </>
   )
 }
