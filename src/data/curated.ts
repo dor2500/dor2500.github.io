@@ -101,6 +101,11 @@ export const CURATED: Record<string, Curated> = {
     platforms: ['android'], stack: ['Java', 'Android WebView'],
     mockup: { kind: 'phone-browser', url: 'nova://start' },
   },
+  'jerusalem-tekoa-weather': {
+    category: 'android',
+    tagline: { en: 'Hebrew RTL weather & clothing advisor for Jerusalem and Tekoa with AGSL shaders', he: 'תחזית מזג אוויר והמלצות לבוש בעברית לירושלים ותקוע, עם שיידרים ב-AGSL' },
+    platforms: ['android'], stack: ['Kotlin', 'Jetpack Compose', 'AGSL'],
+  },
   'SignalFinder-AR': {
     category: 'android',
     tagline: { en: 'Walks you to the spot with the best signal before a speed test', he: 'מוביל אתכם לנקודה עם הקליטה הכי טובה לפני בדיקת מהירות' },
@@ -167,6 +172,11 @@ export const CURATED: Record<string, Curated> = {
     tagline: { en: 'A control center for WinFlexOS with a fast WPF dashboard', he: 'מרכז בקרה ל-WinFlexOS עם לוח מחוונים מהיר ב-WPF' },
     platforms: ['windows'], stack: ['PowerShell', 'WPF'],
   },
+  'office-installer': {
+    category: 'windows',
+    tagline: { en: 'Interactive PowerShell installer for Microsoft Office 2007–2024 & 365 with custom apps and languages', he: 'מתקין PowerShell אינטראקטיבי ל-Microsoft Office 2007–2024 ו-365 עם בחירת תוכנות ושפות' },
+    platforms: ['windows', 'cli'], stack: ['PowerShell'],
+  },
   'WinFlexOS-Setup': {
     category: 'windows',
     tagline: { en: 'The setup menu that runs after a WinFlexOS install', he: 'תפריט ההגדרה שרץ אחרי התקנת WinFlexOS' },
@@ -192,6 +202,16 @@ export const CURATED: Record<string, Curated> = {
     category: 'desktop',
     tagline: { en: 'A Gecko browser with a floating canvas, spaces and hardened privacy', he: 'דפדפן על מנוע Gecko עם קנבס צף, מרחבים ופרטיות מוקשחת' },
     platforms: ['windows', 'macos', 'linux'], stack: ['CSS', 'Gecko', 'user.js'],
+  },
+  gfl: {
+    category: 'desktop', wide: true,
+    tagline: { en: '1:1 port of the official Google Gemini Desktop app for all Linux distributions, with Flatpak & Wayland support', he: 'התאמה מלאה (1:1) של אפליקציית Google Gemini Desktop לכל הפצות לינוקס, עם תמיכה ב-Flatpak ו-Wayland' },
+    platforms: ['linux'], stack: ['JavaScript', 'Electron', 'Flatpak', 'Wayland'],
+  },
+  'moondrop-mm3a-tuner': {
+    category: 'desktop', wide: true,
+    tagline: { en: 'Windows sound-tuning tool for MOONDROP MM3A speakers with WebHID DSP, 8-band EQ and room calibration', he: 'כלי כוונון סאונד ל-Windows עבור רמקולי MOONDROP MM3A עם WebHID DSP, אקולייזר 8 ערוצים וכיול חדר' },
+    platforms: ['windows'], stack: ['JavaScript', 'Electron', 'WebHID'],
   },
   'ytm-desktop': {
     category: 'desktop',
@@ -225,6 +245,17 @@ export const CURATED: Record<string, Curated> = {
     category: 'web', coverIndex: 1, wide: true,
     tagline: { en: 'A recipe book whose pages turn like a real leather-bound book', he: 'ספר מתכונים שהדפים שלו מתהפכים כמו בספר כרוך בעור' },
     platforms: ['web'], stack: ['TypeScript', 'Next.js', 'Supabase'],
+  },
+  'animal-speak-ai': {
+    category: 'web',
+    tagline: { en: 'Hebrew AI web app that translates dog, cat and bird sounds using Web Audio acoustic analysis and Gemini', he: 'אתר AI בעברית לתרגום קולות של כלבים, חתולים וציפורים באמצעות ניתוח אקוסטי ב-Web Audio ו-Gemini' },
+    platforms: ['web'], stack: ['TypeScript', 'Web Audio', 'Gemini'],
+    mockup: { kind: 'phone-browser', url: 'animalspeak.ai' },
+  },
+  'reelforge-ai': {
+    category: 'web',
+    tagline: { en: 'Zero-key AI vertical video engine with trend discovery, multi-scene scripts, Edge-TTS voiceovers and visuals', he: 'מנוע וידאו אנכי מבוסס AI עם איתור טרנדים, תסריטים מרובי סצנות וקריינות Edge-TTS' },
+    platforms: ['windows', 'web'], stack: ['Python', 'TypeScript', 'Edge-TTS'],
   },
   'Command-Library-CMD-Terminal-': {
     category: 'web',
@@ -263,12 +294,78 @@ export const CURATED: Record<string, Curated> = {
     tagline: { en: 'A tactical shooter rebuilt with PBR materials and a modern UI in Godot', he: 'משחק יריות טקטי שנבנה מחדש עם חומרי PBR וממשק מודרני ב-Godot' },
     platforms: ['windows'], stack: ['GDScript', 'Godot'],
   },
+  'geometry-dash-he': {
+    category: 'games', wide: true,
+    tagline: { en: 'Hebrew fan mod for Geometry Dash 2.2: full translation, 8-bit mode, 4K, FPS 1–120, Hebrew narrator & weekly song levels', he: 'מוד עברית ל-Geometry Dash 2.2: תרגום מלא, מצב 8bit, 4K, FPS 1–120, קריין בעברית ושלב שבועי מכל שיר' },
+    platforms: ['windows'], stack: ['C++', 'Python'],
+  },
+  'airxonix-hd': {
+    category: 'games', wide: true,
+    tagline: { en: 'AirXonix (2003) remastered with a Direct3D 11 renderer up to 4K, true widescreen, Hebrew & new power-ups', he: 'רימאסטר ל-AirXonix (2003) עם מנוע Direct3D 11 עד 4K, מסך רחב, תרגום לעברית וכוחות חדשים' },
+    platforms: ['windows'], stack: ['C++', 'Direct3D 11', 'HLSL'],
+  },
+  'pokemon-platinum-hebrew': {
+    category: 'games', wide: true,
+    tagline: { en: 'Full Hebrew fan translation of Pokémon Platinum (~40,000 lines), custom pixel font, RTL & high-res melonDS launcher', he: 'תרגום מעריצים מלא לעברית של פוקימון פלטינום (~40,000 שורות), פונט פיקסל מותאם, RTL ומשגר melonDS' },
+    platforms: ['windows'], stack: ['Python', 'C#', 'melonDS'],
+  },
+  'tavern-roulette': {
+    category: 'games',
+    tagline: { en: 'Android Jetpack Compose party game for 2–8 players with shot-revolver physics, synthesized audio & QR multiplayer', he: 'משחק מסיבות לאנדרואיד ב-Jetpack Compose ל-2–8 שחקנים עם פיזיקת תוף, סאונד מסונתז ומולטיפלייר ב-QR' },
+    platforms: ['android'], stack: ['Kotlin', 'Jetpack Compose', 'Canvas'],
+  },
+  'taki-desktop': {
+    category: 'games',
+    tagline: { en: 'Standalone Windows EXE launcher for the classic Hebrew Taki Flash game, powered by Ruffle', he: 'משגר EXE עצמאי ל-Windows עבור משחק הטאקי הקלאסי בפלאש בעברית, מבוסס Ruffle' },
+    platforms: ['windows'], stack: ['C#', 'Ruffle'],
+    mockup: { kind: 'dashboard', title: 'Taki Desktop' },
+  },
+  'gta-sa-hebrew-azrieli-pack': {
+    category: 'games',
+    tagline: { en: 'GTA San Andreas Hebrew translation, Azrieli Center spawn, God Mode & super vehicles pack with EXE installer', he: 'תרגום לעברית ל-GTA San Andreas, שיגור בעזריאלי, מצב אלמוות ורכבי-על עם מתקין EXE' },
+    platforms: ['windows'], stack: ['Python', 'CLEO'],
+  },
+  'magical-tetris-hebrew-4k': {
+    category: 'games',
+    tagline: { en: 'Magical Tetris Challenge (GBC) with full Hebrew translation, custom 8×8 pixel font & 4K Windows EXE', he: 'Magical Tetris Challenge (GBC) בתרגום מלא לעברית, פונט 8×8 מותאם ומשגר 4K ל-Windows' },
+    platforms: ['windows'], stack: ['Python'],
+  },
+  'naruto-un3-4k-hebrew': {
+    category: 'games',
+    tagline: { en: 'Naruto: Ultimate Ninja 3 4K Hebrew launcher with keyboard & mouse support and all 42 characters unlocked', he: 'משגר 4K בעברית ל-Naruto: Ultimate Ninja 3 עם תמיכה במקלדת ועכבר ופתיחת כל 42 הדמויות' },
+    platforms: ['windows'], stack: ['Python', 'PCSX2'],
+  },
+  'pacman-collection-he': {
+    category: 'games',
+    tagline: { en: 'Hebrew fan translation of Pac-Man Collection (GBA) with a 4K upscaling Windows launcher', he: 'תרגום מלא לעברית של Pac-Man Collection (GBA) עם משגר 4K ופילטרים ל-Windows' },
+    platforms: ['windows'], stack: ['Python', 'C#'],
+  },
+  'angry-birds-space-hebrew': {
+    category: 'games',
+    tagline: { en: 'Full Hebrew translation patch, custom Hebrew fonts and GUI installer for Angry Birds Space PC', he: 'חבילת תרגום מלאה לעברית, פונטים מותאמים ומתקין גרפי ל-Angry Birds Space במחשב' },
+    platforms: ['windows'], stack: ['Python'],
+  },
+  'talking-tom-hebrew': {
+    category: 'games',
+    tagline: { en: 'Talking Tom Cat 2.7 in Hebrew with built-in Israeli Ars Mode (TTS + speech bubble) for modern Android', he: 'טום המדבר 2.7 בעברית מלאה עם מצב ערס מובנה (TTS ובועת דיבור) ותמיכה באנדרואיד מודרני' },
+    platforms: ['android'], stack: ['Java', 'Android'],
+  },
+  'templerun-hebrew-mod': {
+    category: 'games',
+    tagline: { en: 'Hebrew translation and visual restyle patcher for Temple Run on Android', he: 'כלי תרגום לעברית וריסטייל חזותי למשחק Temple Run באנדרואיד' },
+    platforms: ['android', 'windows'], stack: ['Python', 'C#'],
+  },
   'webos-tv-games': {
     category: 'games',
     tagline: { en: 'Retro arcade games packaged for LG webOS TVs, with IPK installers', he: 'משחקי ארקייד רטרו לטלוויזיות LG webOS, עם קובצי IPK להתקנה' },
     platforms: ['webos'], stack: ['HTML', 'webOS SDK'],
   },
 
+  YosefhalpAdBloker: {
+    category: 'bots', wide: true,
+    tagline: { en: 'Network-wide DNS ad blocker combining AdGuard Home & Pi-hole tools with Hebrew RTL UI for Linux & Windows', he: 'חוסם פרסומות רשתי ב-DNS המשלב כלי AdGuard Home ו-Pi-hole עם ממשק עברית מלא (RTL) ללינוקס ו-Windows' },
+    platforms: ['linux', 'windows'], stack: ['TypeScript', 'Go', 'AdGuard Home', 'Pi-hole'],
+  },
   'adguard-plus': {
     category: 'bots', wide: true,
     tagline: { en: 'Modern dark/light theme, AI assistant, self-repair and full Hebrew RTL UI for AdGuard Home', he: 'ערכת עיצוב מודרנית, עוזר AI, תיקון עצמי ותרגום מלא לעברית (RTL) עבור AdGuard Home' },

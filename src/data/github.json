@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-02T15:13:26.136Z",
+ "generatedAt": "2026-12-13T18:33:12.112Z",
  "profile": {
   "login": "dor2500",
   "url": "https://github.com/dor2500",
   "avatar": "https://avatars.githubusercontent.com/u/50528935?v=4",
-  "followers": 7,
+  "followers": 9,
   "since": "2019-05-11T19:08:34Z"
  },
  "repos": [
@@ -135,34 +135,37 @@
   },
   {
    "name": "ai-dj-studio",
-   "description": "100% Local AI DJ Remix & Mashup Studio (Browser Web Audio DSP + Python FastAPI + Demucs)",
+   "description": "AI DJ Studio 2 – תוכנת DJ בעברית עם מיקס AI: שני דקים, ניתוח BPM/סולם, מעברים אוטומטיים | Hebrew DJ software with AI automix",
    "url": "https://github.com/dor2500/ai-dj-studio",
    "homepage": "https://dor2500.github.io/ai-dj-studio/",
-   "language": "Python",
+   "language": "JavaScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-26T16:50:03Z",
+   "pushedAt": "2026-12-05T10:05:53Z",
    "createdAt": "2026-11-26T15:45:42Z",
    "languages": {
-    "Python": 54223,
-    "JavaScript": 33347,
-    "CSS": 14451,
-    "HTML": 9213,
-    "Batchfile": 1342,
-    "Inno Setup": 1272
+    "JavaScript": 138754,
+    "CSS": 17266,
+    "HTML": 12219
    },
-   "release": null,
+   "release": {
+    "tag": "v2.0.0",
+    "name": "AI DJ Studio 2.0",
+    "date": "2026-12-05T10:05:53Z",
+    "url": "https://github.com/dor2500/ai-dj-studio/releases/tag/v2.0.0",
+    "assets": 1
+   },
    "readme": {
-    "summary": "Then open http://127.0.0.1:8765 in your browser, or click Mobile QR to scan and control from your phone over local Wi-Fi.",
+    "summary": "Two decks, a full mixer, colored scrolling waveforms and an AI MIX button. The AI analyzes tempo, beat grid, downbeats, phrases, energy and musical key, picks the mix-out and mix-in points, beat-matches, chooses one of five transition techniques and explains its decision. Automix plays a whole list; Export renders the mix to WAV. Hebrew is the default language; press EN for English.",
     "bullets": [
-     "Works Anywhere (Browser DSP Mode): Open https://dor2500.github.io/ai-dj-studio/ from any computer or phone. Uses 100% client-side Web Audio API DSP (frontend/webdsp.js) to analy…",
-     "Full Desktop Studio Mode (Python + Demucs + YouTube): Run locally on Windows for neural Demucs (htdemucs) 4-stem separation (Vocals, Drums, Bass, Other), Camelot Wheel harmonic …",
-     "Multi-Track Crate (1–10 Tracks): Upload MP3, WAV, FLAC, or OGG files simultaneously.",
-     "6 Curated DJ Style Presets:",
-     "Club / House Remix (127 BPM, 4/4 kick reinforcement, filter sweeps & drop risers)",
-     "Drum & Bass / Jungle Flip (172 BPM, pitch-preserved stretch, breakbeat overlay & sub-bass boost)",
-     "Lo-Fi / Chillhop Remix (80 BPM, slowdown, vinyl crackle, warm low-pass EQ & stereo reverb)",
-     "Festival Mashup (Auto-DJ) (128 BPM, Camelot key-matched pitch shifting, beat-synced stem swapping & crossfades)"
+     "שני דקים + מיקסר בסגנון תוכנות DJ קלאסיות: ג׳וג וילים, פיץ׳, SYNC, נקודות קיו, לופים, קפיצת תיבות, EQ שלושה ערוצים עם פילטר והד, פיידרים, קרוספיידר ומדי עוצמה.",
+     "חלון קצב עם גלי קול צבעוניים של שני השירים, גריד פעימות ומד פאזה שמראה אם הפעימות מסונכרנות.",
+     "מיקס AI — ה-AI מנתח כל שיר: BPM, פעימות ותחילת כל תיבה, פראזות, אנרגיה, פתיח וסיום, וסולם מוזיקלי (גלגל קמלוט). אחר כך הוא:",
+     "בוחר את נקודת היציאה מהשיר הראשון (בסיום שלו, מיושר לפראזה),",
+     "מכניס את השיר השני כך שהדרופ שלו ינחת בדיוק כשהראשון יוצא,",
+     "מתאים טמפו ונועל את הפעימות,",
+     "בוחר טכניקה מתוך חמש: בלנד עם החלפת בס, בלנד EQ רך, סוויפ פילטר, הד החוצה + דרופ, חיתוך מהיר,",
+     "ומסביר בעברית למה הוא בחר כך."
     ]
    },
    "images": [
@@ -175,11 +178,6 @@
      "src": "/shots/ai-dj-studio/01.webp",
      "w": 1400,
      "h": 875
-    },
-    {
-     "src": "/shots/ai-dj-studio/02.webp",
-     "w": 390,
-     "h": 844
     }
    ],
    "videos": []
@@ -233,6 +231,159 @@
    "videos": []
   },
   {
+   "name": "airxonix-hd",
+   "description": "AirXonix (2003) remastered: D3D11 renderer up to 4K, widescreen, Hebrew, new characters, enemies and power-ups. Needs your own copy of the game.",
+   "url": "https://github.com/dor2500/airxonix-hd",
+   "homepage": null,
+   "language": "C++",
+   "stars": 0,
+   "topics": [
+    "airxonix",
+    "direct3d11",
+    "game-mod",
+    "hebrew",
+    "remaster"
+   ],
+   "pushedAt": "2026-12-13T11:15:29Z",
+   "createdAt": "2026-12-12T22:44:04Z",
+   "languages": {
+    "C++": 202646,
+    "Python": 20417,
+    "HLSL": 16800,
+    "Inno Setup": 7232,
+    "PowerShell": 1078
+   },
+   "release": {
+    "tag": "v1.4.0",
+    "name": "AirXonix HD 1.4.0",
+    "date": "2026-12-13T11:15:29Z",
+    "url": "https://github.com/dor2500/airxonix-hd/releases/tag/v1.4.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "שדרוג למשחק AirXonix (2003): מנוע גרפי חדש עד 4K, מסך רחב אמיתי, תרגום מלא לעברית, דמויות חדשות, אויבים, מכשולים וכוחות.",
+    "bullets": [
+     "גרפיקה: מנוע Direct3D 11 חדש עם תאורה וצללים רכים, השתקפויות, חומרים מפורטים והחלקת קצוות. רוב הטקסטורות נוצרו מחדש.",
+     "מסך רחב: תמונה מלאה ב-16:9, בלי מתיחה ובלי פסים שחורים.",
+     "עברית: תפריטים, הוראות, הודעות וחלון הפעלה. אפשר לעבור לאנגלית בחלון ההפעלה.",
+     "תלת־ממד: ארבע מצלמות (קלאסית, קרובה, מבט טייס ותא טייס) עם מפה קטנה, ותמיכה במשקפי אדום־תכלת ובתצוגה צד־לצד.",
+     "שני מסכים: לוח אחד ענק שנפרש על שני המסכים, או זווית נוספת במסך השני.",
+     "שוד בשמיים: מצב משחק נוסף. אוספים שקי שלל, הכוננות עולה, ניידות מרחפות רודפות, ומוסרים את השלל במחסן הזוהר. ככל שהכוננות גבוהה יותר, הבונוס גדול יותר.",
+     "13 דמויות: הכלי המקורי, רובוט, דבורה, חתול מעופף, חייזר, מסוק, דרקון, פינגווין סילון, אסטרונאוט, חד־קרן מכונף, מטוס דו־כנפי, כריש מעופף ווגה, רוכבת הרחפת.",
+     "בוס: תמנון ענק בכל שלב חמישי. ממלאים שטח כדי להביס אותו."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/airxonix-hd/00.webp",
+     "w": 1400,
+     "h": 497
+    },
+    {
+     "src": "/shots/airxonix-hd/01.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/airxonix-hd/02.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/airxonix-hd/03.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/airxonix-hd/04.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/airxonix-hd/05.webp",
+     "w": 1400,
+     "h": 788
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "angry-birds-space-hebrew",
+   "description": "Full Hebrew translation patch and GUI installer (setup.exe) for Angry Birds Space PC",
+   "url": "https://github.com/dor2500/angry-birds-space-hebrew",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-12T14:07:53Z",
+   "createdAt": "2026-12-12T13:59:13Z",
+   "languages": {
+    "Python": 19109
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Angry Birds Space Hebrew v1.0.0 (4K + TTS + Crossover)",
+    "date": "2026-12-12T14:07:53Z",
+    "url": "https://github.com/dor2500/angry-birds-space-hebrew/releases/tag/v1.0.0",
+    "assets": 3
+   },
+   "readme": {
+    "summary": "חבילת תרגום ומודים מלאה לעברית למשחק Angry Birds Space בגרסת ה-PC, כולל:",
+    "bullets": [
+     "תרגום כל הטקסטים במשחק (תפריטים, משימות יומיות, הישגים, חנות, פופ-אפים, פרקים והודעות מערכת) עם תמיכה מלאה בכיווניות RTL (מימין לשמאל).",
+     "פונטים מותאמים בעברית (FONTSPACEBASIC, FONTSPACEBASICSMALL, FONTSPACEBIGHEADLINE, FONTSPACESCORETEXT).",
+     "לוגו ראשי בעברית: \"ציפורים כועסות בחלל\" כולל האנטנה הירוקה האייקונית.",
+     "שלטי פרקים מתורגמים על גבי הכוכבים ותג \"שיא חדש!\".",
+     "דמויות קרוסאובר חדשות (איכות 4x Supersampled):",
+     "מריו (מחליף את הציפור האדומה)",
+     "לואיג'י (מחליף את הציפור הענקית)",
+     "בובספוג (מחליף את ציפור הלייזר)"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/angry-birds-space-hebrew/00.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/angry-birds-space-hebrew/01.webp",
+     "w": 1400,
+     "h": 788
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "animal-speak-ai",
+   "description": "אתר AI בעברית לתרגום קולות של כלבים ובעלי חיים באמצעות ניתוח אקוסטי ו-Gemini Audio AI",
+   "url": "https://github.com/dor2500/animal-speak-ai",
+   "homepage": null,
+   "language": "TypeScript",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-07T22:18:19Z",
+   "createdAt": "2026-12-07T21:56:14Z",
+   "languages": {
+    "TypeScript": 58633,
+    "CSS": 14207,
+    "HTML": 716
+   },
+   "release": null,
+   "readme": {
+    "summary": "אתר אינטראקטיבי בעברית (RTL) לתרגום קולות של בעלי חיים — בדגש על כלבים, חתולים וציפורים — באמצעות ניתוח אקוסטי בזמן אמת (Web Audio API) וחיבור אופציונלי ל-Gemini Multimodal Audio AI.",
+    "bullets": [
+     "הקלטה חיה מהמיקרופון עם תצוגת ספקטרום בזמן אמת (WaveformCanvas).",
+     "העלאת קבצי שמע (.wav, .mp3, .webm, .ogg) לפענוח.",
+     "לוח דוגמאות קול מובנה (Soundboard) המייצר קבצי שמע אמיתיים בדפדפן לבדיקה מיידית גם כשאין כלב לידכם.",
+     "מנוע ניתוח כפול:",
+     "היסטוריית תרגומים הנשמרת מקומית בדפדפן."
+    ]
+   },
+   "images": [],
+   "videos": []
+  },
+  {
    "name": "antigravity-remote",
    "description": "Low-latency remote control for Antigravity IDE (Windows Bridge + Android Compose App + Automated APK Releases)",
    "url": "https://github.com/dor2500/antigravity-remote",
@@ -240,19 +391,19 @@
    "language": "Kotlin",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-22T21:27:58Z",
+   "pushedAt": "2026-12-09T18:01:26Z",
    "createdAt": "2026-11-22T13:51:30Z",
    "languages": {
-    "Kotlin": 166946,
-    "TypeScript": 86830,
+    "Kotlin": 177670,
+    "TypeScript": 89759,
     "PowerShell": 11027,
     "Batchfile": 284
    },
    "release": {
-    "tag": "v1.3.1",
-    "name": "Antigravity Remote v1.3.1",
-    "date": "2026-11-22T21:28:33Z",
-    "url": "https://github.com/dor2500/antigravity-remote/releases/tag/v1.3.1",
+    "tag": "v1.3.2",
+    "name": "Antigravity Remote v1.3.2",
+    "date": "2026-12-09T18:00:15Z",
+    "url": "https://github.com/dor2500/antigravity-remote/releases/tag/v1.3.2",
     "assets": 2
    },
    "readme": {
@@ -347,16 +498,23 @@
    "language": "JavaScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-27T13:45:21Z",
+   "pushedAt": "2026-12-13T11:00:40Z",
    "createdAt": "2026-11-26T17:29:45Z",
    "languages": {
-    "JavaScript": 261272,
-    "CSS": 86554,
-    "HTML": 27538,
-    "Python": 13726,
-    "Shell": 458
+    "JavaScript": 420646,
+    "CSS": 156289,
+    "HTML": 39676,
+    "Python": 19741,
+    "Java": 16920,
+    "Shell": 4675
    },
-   "release": null,
+   "release": {
+    "tag": "android-v1.0.0",
+    "name": "BURGERS.IL לאנדרואיד 1.0.0",
+    "date": "2026-12-11T19:45:47Z",
+    "url": "https://github.com/dor2500/burgers-il/releases/tag/android-v1.0.0",
+    "assets": 2
+   },
    "readme": {
     "summary": "כל הסרטונים של @burgers.il במקום אחד: אתר סטטי מהיר ורספונסיבי שמוכן לפריסה ב-GitHub Pages. כל כרטיס פותח את הסרטון עם טיזר פתיחה של כמה שניות (נחתך בסוף משפט, לא באמצע מילה), ואת ההמשך המלא רואים באינסטגרם.",
     "bullets": [
@@ -633,13 +791,13 @@
    "language": "TypeScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-23T18:41:50Z",
+   "pushedAt": "2026-12-02T20:29:36Z",
    "createdAt": "2026-11-21T14:05:38Z",
    "languages": {
-    "TypeScript": 206879,
+    "TypeScript": 213224,
     "CSS": 18099,
     "JavaScript": 7681,
-    "HTML": 1523,
+    "HTML": 2398,
     "Shell": 338
    },
    "release": null,
@@ -886,6 +1044,185 @@
    "videos": []
   },
   {
+   "name": "geometry-dash-he",
+   "description": "מוד עברית ל-Geometry Dash 2.2: תרגום, 8bit, FPS 1-120, 4K, קריין בעברית ושלב שבועי מכל שיר | Hebrew fan mod",
+   "url": "https://github.com/dor2500/geometry-dash-he",
+   "homepage": null,
+   "language": "C++",
+   "stars": 0,
+   "topics": [
+    "geometry-dash",
+    "hebrew",
+    "mod",
+    "rtl",
+    "translation"
+   ],
+   "pushedAt": "2026-12-13T18:12:53Z",
+   "createdAt": "2026-12-13T13:32:18Z",
+   "languages": {
+    "C++": 120924,
+    "Python": 19585,
+    "PowerShell": 2565,
+    "Batchfile": 339
+   },
+   "release": {
+    "tag": "v1.0",
+    "name": "Geometry Dash בעברית 1.0",
+    "date": "2026-12-13T13:32:36Z",
+    "url": "https://github.com/dor2500/geometry-dash-he/releases/tag/v1.0",
+    "assets": 4
+   },
+   "readme": {
+    "summary": "מוד מעריצים לגרסת Windows של Geometry Dash 2.2: תרגום לעברית, מצב 8bit, בחירת FPS, רינדור ב-4K, קריין בעברית, חמישה שלבים חדשים – ושלב השבוע, שנבנה לבד מכל שיר שתבחרו.",
+    "bullets": [
+     "נבנה ונבדק רק על 2.200 ל-Windows. בגרסה אחרת חלק מהתכונות לא יעבדו, וזה לא נבדק.",
+     "לא עובד יחד עם Geode – שניהם משתמשים באותו שם קובץ (XINPUT910.dll).",
+     "הקריין משתמש בקול העברי של Windows. אם הוא חסר: הגדרות ← זמן ושפה ← דיבור ← הוספת קולות ← עברית. את המשפטים אפשר לערוך ב-gdhe\\voice.tsv.",
+     "נשארו באנגלית: שמות השלבים והשירים המקוריים, הסברים ארוכים על טריגרים בעורך, הלוגו ושלט החנות.",
+     "התרגום יושב ב-gdhe\\lang.tsv. מצאתם טעות? פתחו Issue."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/geometry-dash-he/00.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/geometry-dash-he/01.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/geometry-dash-he/02.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/geometry-dash-he/03.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/geometry-dash-he/04.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/geometry-dash-he/05.webp",
+     "w": 560,
+     "h": 315
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "gfl",
+   "description": "GFL (Gemini for Linux) — 1:1 port of the official Google Gemini Desktop App for all Linux distributions",
+   "url": "https://github.com/dor2500/gfl",
+   "homepage": null,
+   "language": "HTML",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-05T10:16:27Z",
+   "createdAt": "2026-12-03T04:28:37Z",
+   "languages": {
+    "HTML": 71010,
+    "Shell": 10746,
+    "JavaScript": 5794
+   },
+   "release": {
+    "tag": "v1.21.3",
+    "name": "v1.21.3",
+    "date": "2026-12-04T19:30:23Z",
+    "url": "https://github.com/dor2500/gfl/releases/tag/v1.21.3",
+    "assets": 5
+   },
+   "readme": {
+    "summary": "If flatpak is installed, the script installs GFL as a Flatpak automatically (set GFLNOFLATPAK=1 to skip that).",
+    "bullets": [
+     "1:1 Official App Core: Uses the exact extracted Google Gemini Desktop UI, localization (locales), Google Sans fonts, Mini Chat, Share-to-Content (stc), Sign-In, Settings, and Fi…",
+     "Linux Bootstrap (src/linuxbootstrap.js):",
+     "Configures Wayland & X11 Ozone flags (UseOzonePlatform, WaylandWindowDecorations, GlobalShortcutsPortal, ozone-platform-hint=auto).",
+     "Automatically applies --no-sandbox inside AppImage on Ubuntu 24.04+ / hardened kernels where unprivileged user namespaces are restricted.",
+     "Safely stubs Windows-only Named Pipe IPC (\\\\.\\pipe\\Google.Gemini.AppLauncher) so the app runs cleanly without GeminiAppLauncher.exe or gemininative.node.",
+     "Adds native Linux System Tray integration (assets/icon.png) and a global Ctrl+Shift+G toggle shortcut.",
+     "Universal Linux Packaging:",
+     "Packaged as AppImage, .deb, .rpm, and .tar.gz via electron-builder and GitHub Actions."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/gfl/00.webp",
+     "w": 1400,
+     "h": 1008
+    },
+    {
+     "src": "/shots/gfl/01.webp",
+     "w": 1400,
+     "h": 70
+    },
+    {
+     "src": "/shots/gfl/02.webp",
+     "w": 1360,
+     "h": 360
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "gta-sa-hebrew-azrieli-pack",
+   "description": "GTA San Andreas Ultimate Hebrew, Azrieli Spawn, God Mode, All Weapons & Super Vehicles Pack with Windows EXE Installer",
+   "url": "https://github.com/dor2500/gta-sa-hebrew-azrieli-pack",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-12T18:22:30Z",
+   "createdAt": "2026-12-12T18:19:28Z",
+   "languages": {
+    "Python": 6006
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "v1.0.0 — Ultimate Hebrew & Azrieli Pack (EXE Installer)",
+    "date": "2026-12-12T18:19:39Z",
+    "url": "https://github.com/dor2500/gta-sa-hebrew-azrieli-pack/releases/tag/v1.0.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "All-in-one CLEO gameplay pack, crisp Hebrew font & GXT fixes, extended draw distance, and modern controls for GTA San Andreas (1.0 US), packaged with a standalone Windows .exe installer.",
+    "bullets": [
+     "Azrieli Center Spawn (F5): Automatically teleports CJ to Azrieli Plaza on spawn and anytime you press F5.",
+     "All Weapons (F5 / F6 / F10):",
+     "Set 1 (F5 / Default): Katana, Desert Eagle, Combat Shotgun, MP5, M4, Sniper Rifle, Heat-Seeking RPG (locks onto police helicopters), Grenades, Fire Extinguisher, Parachute (9999…",
+     "Toggle Heavy (F6): Switch instantly between Heat-Seeking RPG and Minigun.",
+     "Set 2 (F10): Chainsaw, Silenced 9mm, Sawn-Off Shotgun, Tec-9, AK-47, Flamethrower, Satchel Charges, Thermal Goggles, Camera.",
+     "God Mode & Unlimited Money: Full immunity (02AB), locked 200 HP, $999,999,999 cash, Hitman (1000) weapon skills, and max Driving/Flying/Stamina/Muscle stats. Police still chase …",
+     "Tiger Super-Sprint (Shift): Hold Left Shift on foot for 2.5x sprint speed + infinite stamina.",
+     "Indestructible Super Vehicles (F8 / F9):"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/gta-sa-hebrew-azrieli-pack/00.webp",
+     "w": 1000,
+     "h": 560
+    },
+    {
+     "src": "/shots/gta-sa-hebrew-azrieli-pack/01.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/gta-sa-hebrew-azrieli-pack/02.webp",
+     "w": 512,
+     "h": 512
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "home-rms",
    "description": "Consent-based LAN remote management system (.NET 9: WPF controller + tray agent, gRPC over mutual TLS)",
    "url": "https://github.com/dor2500/home-rms",
@@ -893,7 +1230,7 @@
    "language": "C#",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-28T22:07:49Z",
+   "pushedAt": "2026-12-05T21:02:47Z",
    "createdAt": "2026-11-15T19:18:38Z",
    "languages": {
     "C#": 1795477,
@@ -905,11 +1242,11 @@
     "HTML": 687
    },
    "release": {
-    "tag": "v2.9.0",
-    "name": "Home RMS v2.9.0 — Rebuilt Sidebar, Cleaner Header & AI Chat UI",
-    "date": "2026-11-28T22:02:15Z",
-    "url": "https://github.com/dor2500/home-rms/releases/tag/v2.9.0",
-    "assets": 7
+    "tag": "v3.3.0",
+    "name": "Home RMS v3.3.0 — Printers, Quick Commands & Calmer Auto-Lock",
+    "date": "2026-12-05T21:05:17Z",
+    "url": "https://github.com/dor2500/home-rms/releases/tag/v3.3.0",
+    "assets": 14
    },
    "readme": {
     "summary": "Home RMS — Consent-Based LAN Remote Management System (.NET 9)",
@@ -1027,7 +1364,7 @@
    "url": "https://github.com/dor2500/israel-tv-plus",
    "homepage": "https://dor2500.github.io/israel-tv-plus/",
    "language": "JavaScript",
-   "stars": 10,
+   "stars": 16,
    "topics": [
     "android-tv",
     "hebrew",
@@ -1040,29 +1377,29 @@
     "tizen",
     "webos"
    ],
-   "pushedAt": "2026-12-02T14:15:51Z",
+   "pushedAt": "2026-12-12T17:11:41Z",
    "createdAt": "2026-10-23T08:32:40Z",
    "languages": {
-    "JavaScript": 1270910,
+    "JavaScript": 1442608,
     "Kotlin": 972390,
-    "Python": 828133,
-    "CSS": 277192,
+    "Python": 833447,
+    "CSS": 290003,
     "PowerShell": 113151,
     "HTML": 66853,
     "Java": 38900,
-    "C#": 9132,
+    "C#": 9130,
     "Swift": 4276,
     "Shell": 4057,
-    "Inno Setup": 1732,
+    "Inno Setup": 1730,
     "Dockerfile": 556,
     "Batchfile": 491,
     "TypeScript": 266
    },
    "release": {
-    "tag": "v4.8.107",
-    "name": "Israel TV+ v4.8.107",
-    "date": "2026-12-02T14:16:16Z",
-    "url": "https://github.com/dor2500/israel-tv-plus/releases/tag/v4.8.107",
+    "tag": "v4.9.1",
+    "name": "Israel TV+ v4.9.1",
+    "date": "2026-12-12T17:12:11Z",
+    "url": "https://github.com/dor2500/israel-tv-plus/releases/tag/v4.9.1",
     "assets": 11
    },
    "readme": {
@@ -1156,6 +1493,53 @@
    ]
   },
   {
+   "name": "jerusalem-tekoa-weather",
+   "description": "Hebrew RTL Android weather & clothing advisor for Jerusalem (02ws) and Tekoa (Open-Meteo) with AGSL shaders and Jetpack Compose",
+   "url": "https://github.com/dor2500/jerusalem-tekoa-weather",
+   "homepage": null,
+   "language": "Kotlin",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-04T12:42:49Z",
+   "createdAt": "2026-12-03T12:19:15Z",
+   "languages": {
+    "Kotlin": 148915
+   },
+   "release": {
+    "tag": "v1.2.0",
+    "name": "v1.2.0 — עיצוב Flat Material 3 Expressive ונתוני ירושמיים כלשונם",
+    "date": "2026-12-04T12:42:49Z",
+    "url": "https://github.com/dor2500/jerusalem-tekoa-weather/releases/tag/v1.2.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "אפליקציית אנדרואיד (Jetpack Compose + AGSL Shaders) הממליצה מה ללבוש בכל רגע בירושלים ובתקוע, עם נתונים חיים מתחנת 02ws (ירושמיים) ומ-Open-Meteo.",
+    "bullets": [
+     "נתונים חיים משני מקורות אמינים:",
+     "ירושלים: שליפת נתונים חיים מ-02ws.co.il (02wsjson.txt + ניקוי ופענוח HTML עם Jsoup).",
+     "תקוע (גוש עציון): נתוני אמת מ-Open-Meteo (31.6514, 35.2286, גובה ~672 מ׳).",
+     "מנוע המלצות לבוש חכם בעברית (ClothingRuleEngine): מתחשב בטמפרטורה בפועל, עומס קור/רוח (feelsLike), משבי רוח, סיכוי למשקעים וצניחת טמפרטורה בערב.",
+     "רקע אטמוספרי ב-AGSL (RuntimeShader): שיידר מותאם אישית לאנדרואיד 13+ המגיב למצב מזג האוויר, שעת היום, גשם והטיית המכשיר (Gyroscope Parallax), עם Fallback חלק לגרסאות ישנות יותר.",
+     "אנימציות ופיזיקה:",
+     "אייקוני לבוש מונפשים (Canvas)",
+     "SharedTransitionLayout למעבר חלק בין כרטיס ההמלצה לפירוט השכבות המלא"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/jerusalem-tekoa-weather/00.webp",
+     "w": 1376,
+     "h": 768
+    },
+    {
+     "src": "/shots/jerusalem-tekoa-weather/01.webp",
+     "w": 896,
+     "h": 1200
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "klidim",
    "description": "קלידים · Klidim – פסנתר למחשב בעברית: נגינה מהמקלדת, תווים נופלים, הקלטה ומקלדת MIDI",
    "url": "https://github.com/dor2500/klidim",
@@ -1229,6 +1613,58 @@
      "src": "/shots/klidim/05.webp",
      "w": 1400,
      "h": 868
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "magical-tetris-hebrew-4k",
+   "description": "Magical Tetris Challenge (GBC) - Full Hebrew Translation & 4K Ultra HD Windows EXE",
+   "url": "https://github.com/dor2500/magical-tetris-hebrew-4k",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-12T15:59:53Z",
+   "createdAt": "2026-12-12T15:37:04Z",
+   "languages": {
+    "Python": 76050
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Magical Tetris Challenge 4K - מהדורת עברית מלאה (v1.0.0)",
+    "date": "2026-12-12T15:37:36Z",
+    "url": "https://github.com/dor2500/magical-tetris-hebrew-4k/releases/tag/v1.0.0",
+    "assets": 5
+   },
+   "readme": {
+    "summary": "תרגום מלא לעברית + שדרוג לרזולוציית 4K Ultra HD (3840×2160) למשחק הקלאסי Magical Tetris Challenge (Game Boy Color), ארוז כקובץ EXE עצמאי ל-Windows עם ממשק עברי, תמיכה בשלטים, פילטרים חיים ושמירות מהירות.",
+    "bullets": [
+     "תרגום מלא לעברית (1,027 שורות טקסט):",
+     "פונט 8×8 עברי מלא (א–ת כולל אותיות סופיות ך ם ן ף ץ) מוטמע ישירות ב-ROM.",
+     "תמיכה מלאה בכיווניות RTL (מימין לשמאל) באמצעות BiDi.",
+     "תרגום של התפריטים, מסך בחירת השפה (עברית), מצבי המשחק (טטריס רגיל, טטריס הפוך, טטריס קסום, טטריס הרמוני, טטריס רמזור, טטריס מגדל, טטריס מטרה), המכתבים והדיאלוגים במצב הסיפור (Qu…",
+     "תצוגת 4K UHD (3840×2160) בזמן אמת:",
+     "3 מצבי תצוגה חיים (F1):",
+     "מסגרת צד ייעודית ברזולוציית 4K עם מקרא מקשים וקיצורים בעברית.",
+     "קובץ EXE מסודר ועצמאי ל-Windows:"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/magical-tetris-hebrew-4k/00.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/magical-tetris-hebrew-4k/01.webp",
+     "w": 1400,
+     "h": 788
+    },
+    {
+     "src": "/shots/magical-tetris-hebrew-4k/02.webp",
+     "w": 1400,
+     "h": 788
     }
    ],
    "videos": []
@@ -1324,6 +1760,115 @@
      "src": "/shots/minesweeper-ultra-4k/01.webp",
      "w": 1000,
      "h": 420
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "moondrop-mm3a-tuner",
+   "description": "Desktop Windows (.exe / Setup.exe) Sound-Tuning Tool for MOONDROP MM3A speakers with WebHID DSP, 8-band Parametric EQ, Room Calibration, APO/REW Import & Hebrew RTL",
+   "url": "https://github.com/dor2500/moondrop-mm3a-tuner",
+   "homepage": null,
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-07T20:03:53Z",
+   "createdAt": "2026-12-07T19:25:26Z",
+   "languages": {
+    "JavaScript": 146208,
+    "HTML": 40940,
+    "CSS": 25955
+   },
+   "release": {
+    "tag": "v1.2.0",
+    "name": "MOONDROP MM3A Sound-Tuning Tool v1.2.0",
+    "date": "2026-12-07T20:03:53Z",
+    "url": "https://github.com/dor2500/moondrop-mm3a-tuner/releases/tag/v1.2.0",
+    "assets": 2
+   },
+   "readme": {
+    "summary": "A standalone Windows desktop application (.exe / Setup.exe) for MOONDROP MM3A (and compatible FreeDSP Pro devices), modeled closely after the official MOONDROP Sound-Tuning Tool with expanded desktop-only power features.",
+    "bullets": [
+     "Native USB HID Support (No Extra Drivers) — Connects directly to MOONDROP MM3A (VID 0x35D8 · PID 0x012E, Report 0x4B) via Electron WebHID.",
+     "Virtual MM3A Demo Mode — Test and explore every feature offline without hardware connected.",
+     "Official Hardware Presets — One-click switching between Monitor, Music, Movie, and Game stored in MM3A DSP firmware.",
+     "8-Band Interactive Parametric EQ —",
+     "Real-time frequency response graph (20 Hz – 20 kHz, -24 dB to +18 dB) with draggable nodes, scroll-wheel Q adjustment, and double-click bypass.",
+     "Supports Peaking, Low Shelf, High Shelf, Low Pass, High Pass, and Bypass.",
+     "Master dB Volume Boost (-12 dB to +12 dB) with instant +3 / +6 / +9 / +12 dB presets, real-time Peak / Clipping meter, and Quick Tone Sliders (Bass 90Hz, Mids / Vocal, Treble 8k…",
+     "Target Curve Overlays (Harman Speaker, Flat 0dB, Warm, V-Shape) directly on the DSP graph."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/moondrop-mm3a-tuner/00.webp",
+     "w": 1400,
+     "h": 880
+    },
+    {
+     "src": "/shots/moondrop-mm3a-tuner/01.webp",
+     "w": 1400,
+     "h": 880
+    },
+    {
+     "src": "/shots/moondrop-mm3a-tuner/02.webp",
+     "w": 1400,
+     "h": 880
+    },
+    {
+     "src": "/shots/moondrop-mm3a-tuner/03.webp",
+     "w": 1400,
+     "h": 880
+    },
+    {
+     "src": "/shots/moondrop-mm3a-tuner/04.webp",
+     "w": 1400,
+     "h": 880
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "naruto-un3-4k-hebrew",
+   "description": "Naruto: Ultimate Ninja 3 (SLUS-21727) 4K Hebrew Edition Launcher with Keyboard & Mouse support and all 42 characters unlocked",
+   "url": "https://github.com/dor2500/naruto-un3-4k-hebrew",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-12T15:51:06Z",
+   "createdAt": "2026-12-12T15:36:02Z",
+   "languages": {
+    "Python": 32568
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Naruto: Ultimate Ninja 3 — 4K Hebrew Edition v1.0.0",
+    "date": "2026-12-12T15:36:24Z",
+    "url": "https://github.com/dor2500/naruto-un3-4k-hebrew/releases/tag/v1.0.0",
+    "assets": 4
+   },
+   "readme": {
+    "summary": "לאנצ'ר ייעודי ומסודר ל-Windows להפעלת Naruto: Ultimate Ninja 3 (USA / SLUS-21727) ברזולוציית 4K (2160p) עם תמיכה מלאה במקלדת ועכבר, מסך רחב 16:9, ופתיחה מיידית של כל 42 הדמויות.",
+    "bullets": [
+     "לאנצ'ר בעברית (NarutoUN34KHebrewLauncher.exe): ממשק מודרני ונקי בעברית להפעלת המשחק בקליק אחד.",
+     "שיפור גרפי ל-4K (6x Native / 2160p): הגדרות PCSX2 אוטומטיות עם Anisotropic Filtering 16x, תמיכה ב-Vulkan/D3D12, ומסך רחב 16:9 (SLUS-21727EE3737A4.pnach).",
+     "תאימות מלאה למקלדת ועכבר: מיפוי מוכן מראש ל-WASD, קליק שמאלי/ימני, רווח ועוד (עם אפשרות מעבר לשלט בקליק אחד).",
+     "כל 42 הדמויות פתוחות מההתחלה: קובץ צ'יט מובנה (EE3737A4.pnach) שפותח את כל הדמויות במצב Duel/VS ובמצב Mission.",
+     "התקנה אוטומטית של PCSX2: הורדה והתקנה בלחיצת כפתור מתוך הלאנצ'ר (ללא צורך בהגדרה ידנית).",
+     "תיקיית טקסטורות HD בעברית: תמיכה אוטומטית ב-LoadTextureReplacements עבור SLUS-21727."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/naruto-un3-4k-hebrew/00.webp",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "/shots/naruto-un3-4k-hebrew/01.webp",
+     "w": 1280,
+     "h": 720
     }
    ],
    "videos": []
@@ -1430,6 +1975,66 @@
    "videos": []
   },
   {
+   "name": "office-installer",
+   "description": null,
+   "url": "https://github.com/dor2500/office-installer",
+   "homepage": null,
+   "language": "PowerShell",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-13T18:06:45Z",
+   "createdAt": "2026-12-13T17:41:50Z",
+   "languages": {
+    "PowerShell": 133987
+   },
+   "release": null,
+   "readme": {
+    "summary": "Choose a Microsoft Office version, the apps and the languages you want, and install it. Covers Office 2007 to 2024 and Microsoft 365, in one PowerShell window with nothing to set up first.",
+    "bullets": [
+     "install.ps1: the single file that irm ... | iex runs. Built, do not edit by hand",
+     "build.ps1: bundles src/ into install.ps1",
+     "src/OfficeCatalog.ps1: versions, editions, apps, add-ons, channels and languages",
+     "src/ConfigGenerator.ps1: writes configuration.xml (2013 and later) and config.xml (2007 and 2010)",
+     "src/DeploymentEngine.ps1: downloads, checks and runs Microsoft's setup",
+     "src/MainWindow.xaml, src/GuiController.ps1: the window and its behaviour",
+     "docs/capture-screenshots.ps1: regenerates the pictures on this page"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/office-installer/00.webp",
+     "w": 1400,
+     "h": 902
+    },
+    {
+     "src": "/shots/office-installer/01.webp",
+     "w": 1400,
+     "h": 902
+    },
+    {
+     "src": "/shots/office-installer/02.webp",
+     "w": 1400,
+     "h": 902
+    },
+    {
+     "src": "/shots/office-installer/03.webp",
+     "w": 1400,
+     "h": 902
+    },
+    {
+     "src": "/shots/office-installer/04.webp",
+     "w": 1400,
+     "h": 902
+    },
+    {
+     "src": "/shots/office-installer/05.webp",
+     "w": 1400,
+     "h": 902
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "OmniBlock-DNS",
    "description": "OmniBlock-DNS",
    "url": "https://github.com/dor2500/OmniBlock-DNS",
@@ -1460,6 +2065,77 @@
    "videos": []
   },
   {
+   "name": "pacman-collection-he",
+   "description": "Hebrew fan translation of Pac-Man Collection (GBA) + 4K launcher | פקמן קולקשן בעברית",
+   "url": "https://github.com/dor2500/pacman-collection-he",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [
+    "gba",
+    "hebrew",
+    "mgba",
+    "pac-man",
+    "rom-hack",
+    "translation"
+   ],
+   "pushedAt": "2026-12-07T05:39:16Z",
+   "createdAt": "2026-12-07T05:38:55Z",
+   "languages": {
+    "Python": 37151,
+    "C#": 13603,
+    "PowerShell": 1861
+   },
+   "release": {
+    "tag": "v1.0",
+    "name": "v1.0 – פקמן קולקשן בעברית",
+    "date": "2026-12-07T05:39:16Z",
+    "url": "https://github.com/dor2500/pacman-collection-he/releases/tag/v1.0",
+    "assets": 2
+   },
+   "readme": {
+    "summary": "תרגום מעריצים מלא לעברית של Pac-Man Collection ל-Game Boy Advance, עם משגר (EXE) שמריץ את המשחק במסך מלא ברזולוציית 4K עם פילטרים להגדלת התמונה.",
+    "bullets": [
+     "בפעם הראשונה בוחרים את קובץ ה-ROM המקורי – המשגר בודק שהוא הגרסה הנכונה (CRC32 6E5C16F4) ומחיל עליו את התרגום.",
+     "מסך מלא 4K או חלון, 7 פילטרים, החלקת תנועה. ההגדרות נשמרות.",
+     "מקשים: חצים = תזוזה · X = A · Z = B · Enter = Start · Tab = הרצה מהירה · Shift+F1..F9 = שמירת מצב · F1..F9 = טעינה · Ctrl+F = מסך מלא. אפשר גם לשחק עם שלט."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/pacman-collection-he/00.webp",
+     "w": 1284,
+     "h": 572
+    },
+    {
+     "src": "/shots/pacman-collection-he/01.webp",
+     "w": 1400,
+     "h": 498
+    },
+    {
+     "src": "/shots/pacman-collection-he/02.webp",
+     "w": 1400,
+     "h": 498
+    },
+    {
+     "src": "/shots/pacman-collection-he/03.webp",
+     "w": 1400,
+     "h": 498
+    },
+    {
+     "src": "/shots/pacman-collection-he/04.webp",
+     "w": 1400,
+     "h": 498
+    },
+    {
+     "src": "/shots/pacman-collection-he/05.webp",
+     "w": 1400,
+     "h": 498
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "pihole-plus",
    "description": "Modern theme, AI assistant and self-repair for the Pi-hole v6 web interface, with full Hebrew (RTL) translation",
    "url": "https://github.com/dor2500/pihole-plus",
@@ -1473,16 +2149,22 @@
     "pihole",
     "rtl"
    ],
-   "pushedAt": "2026-11-28T23:56:28Z",
+   "pushedAt": "2026-12-12T22:28:39Z",
    "createdAt": "2026-11-28T03:42:26Z",
    "languages": {
-    "Python": 138220,
-    "JavaScript": 125610,
-    "CSS": 66563,
-    "Shell": 8306,
+    "Python": 175021,
+    "JavaScript": 156469,
+    "CSS": 73457,
+    "Shell": 8913,
     "Answer Set Programming": 3375
    },
-   "release": null,
+   "release": {
+    "tag": "v1.10.0",
+    "name": "Pi-hole Plus 1.10.0",
+    "date": "2026-12-12T22:28:40Z",
+    "url": "https://github.com/dor2500/pihole-plus/releases/tag/v1.10.0",
+    "assets": 0
+   },
    "readme": {
     "summary": "Pi-hole Plus sits on top of the stock Pi-hole admin interface. Nothing about how Pi-hole blocks changes. You log in the same way, and it adds a new theme, new tools and an AI assistant that works with your real Pi-hole data. It re-applies itself automatically after Pi-hole updates.",
     "bullets": [
@@ -1492,8 +2174,8 @@
      "🩺 Diagnostics & self-repair: every 10 minutes it checks DNS resolution, services, blocklist age, disk space, memory, the clock, failed system units and Pi-hole's own diagnosis …",
      "🔍 Why is it blocked?: tells you whether a site is really blocked right now. It asks Pi-hole the way a device does and reads what happened to each device. If it is blocked, it g…",
      "🔐 Face ID / fingerprint login: log in from your phone with a passkey instead of the password. The phone verifies you, the server checks the signature, and no password is stored…",
-     "📲 Phone notifications: free push messages through the ntfy app (no account): a new device joined, the internet dropped or came back, a self-repair ran, an update finished, plus…",
-     "⏱️ Allow for a while: open a blocked site for 10 minutes or an hour (from Why is it blocked? or a device's details). It goes back to exactly how it was by itself, including your…"
+     "📺 YouTube without ads on TVs: the server connects to the YouTube app on smart TVs and consoles, mutes ads, presses Skip as soon as it can and jumps over sponsor segments. Insta…",
+     "📲 Phone notifications: free push messages through the ntfy app (no account): a new device joined, the internet dropped or came back, a self-repair ran, an update finished, plus…"
     ]
    },
    "images": [
@@ -1531,6 +2213,83 @@
    "videos": []
   },
   {
+   "name": "pokemon-platinum-hebrew",
+   "description": "Pokémon Platinum Hebrew fan translation – full Hebrew text, pixel font, RTL, high-res melonDS, all 493 Pokémon, new NPCs (patch only, no ROM)",
+   "url": "https://github.com/dor2500/pokemon-platinum-hebrew",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [
+    "fan-translation",
+    "hebrew",
+    "nds",
+    "pokemon",
+    "pokemon-platinum",
+    "rom-hack",
+    "translation"
+   ],
+   "pushedAt": "2026-12-07T23:03:12Z",
+   "createdAt": "2026-12-07T05:10:30Z",
+   "languages": {
+    "Python": 73901,
+    "Java": 11019,
+    "C#": 8986
+   },
+   "release": {
+    "tag": "v1.3",
+    "name": "פוקימון פלטינום בעברית 1.3",
+    "date": "2026-12-07T23:03:13Z",
+    "url": "https://github.com/dor2500/pokemon-platinum-hebrew/releases/tag/v1.3",
+    "assets": 3
+   },
+   "readme": {
+    "summary": "אפשר גם להחיל את pokemonplatinumhebrew.bps בכל כלי BPS (למשל Rom Patcher JS או Floating IPS) ולשחק בכל אמולטור.",
+    "bullets": [
+     "תרגום מלא לעברית: כ־40,000 שורות טקסט: דיאלוגים, תפריטים, קרבות, שמות פוקימונים, מתקפות, חפצים, יכולות ומקומות.",
+     "גופן עברי חדש: אותיות שצוירו פיקסל־פיקסל בסגנון של המשחק, כולל אותיות סופיות.",
+     "מימין לשמאל: כל שורה מסודרת בכיוון הנכון, תיבות הדיאלוג מיושרות לימין, ומספרים ושמות באנגלית נשארים קריאים.",
+     "איכות גבוהה (\"4K\"): ה־3D מוצג ב־melonDS ברזולוציה פנימית פי 8 (2048×1536 לכל מסך) עם OpenGL.",
+     "כל 493 הפוקימונים בטבע: מכל האזורים (קאנטו עד סינו), מסודרים לפי חוזק: חלשים בהתחלה, אגדיים בסוף ובמקומות נדירים.",
+     "דמויות חדשות בערים:",
+     "טווינליף טאון: סבתא שושנה (ריולו, איווי, דרטיני + חפצים), קפטן ברק (קרב ראשון), המאסטרית נוגה (אתגר לסוף המשחק) ואבנר המספר.",
+     "סנדג'ם טאון: פרופסור דני (מתחילי קנטו), האחות מיכל (ריפוי צוות מיידי) ואיתי האספן (מאמן לקרב)."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/pokemon-platinum-hebrew/00.webp",
+     "w": 1400,
+     "h": 526
+    },
+    {
+     "src": "/shots/pokemon-platinum-hebrew/01.webp",
+     "w": 512,
+     "h": 768
+    },
+    {
+     "src": "/shots/pokemon-platinum-hebrew/02.webp",
+     "w": 512,
+     "h": 768
+    },
+    {
+     "src": "/shots/pokemon-platinum-hebrew/03.webp",
+     "w": 512,
+     "h": 768
+    },
+    {
+     "src": "/shots/pokemon-platinum-hebrew/04.webp",
+     "w": 512,
+     "h": 768
+    },
+    {
+     "src": "/shots/pokemon-platinum-hebrew/05.webp",
+     "w": 512,
+     "h": 768
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "pulse-speed",
    "description": "Pulse: a modern Material You internet speed test for Android",
    "url": "https://github.com/dor2500/pulse-speed",
@@ -1549,10 +2308,10 @@
     "speed-test",
     "speedtest"
    ],
-   "pushedAt": "2026-12-01T16:46:42Z",
+   "pushedAt": "2026-12-07T22:09:58Z",
    "createdAt": "2026-11-08T06:11:04Z",
    "languages": {
-    "Kotlin": 476708,
+    "Kotlin": 501133,
     "JavaScript": 41371,
     "Python": 29638,
     "CSS": 12195,
@@ -1561,10 +2320,10 @@
     "Shell": 960
    },
    "release": {
-    "tag": "v1.10.4",
-    "name": "Pulse v1.10.4",
-    "date": "2026-12-01T16:46:42Z",
-    "url": "https://github.com/dor2500/pulse-speed/releases/tag/v1.10.4",
+    "tag": "v1.12.0",
+    "name": "Pulse v1.12.0",
+    "date": "2026-12-07T22:09:59Z",
+    "url": "https://github.com/dor2500/pulse-speed/releases/tag/v1.12.0",
     "assets": 2
    },
    "readme": {
@@ -1650,6 +2409,50 @@
      "src": "/shots/pulse-speed/13.webp",
      "w": 512,
      "h": 512
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "reelforge-ai",
+   "description": null,
+   "url": "https://github.com/dor2500/reelforge-ai",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-05T13:57:18Z",
+   "createdAt": "2026-12-05T13:22:20Z",
+   "languages": {
+    "Python": 109396,
+    "TypeScript": 58002,
+    "CSS": 454,
+    "HTML": 397
+   },
+   "release": null,
+   "readme": {
+    "summary": "ReelForge AI works immediately with zero paid API keys using: - Pollinations AI for 1080x1920 AI visual generation - Edge-TTS for neural voiceovers - Built-in Script Director & Procedural Ambient Synth",
+    "bullets": [
+     "100% AI-Generated Video Engine (Zero Stock Footage):",
+     "Autonomous Trend Discovery: Fetches trending topics from Google Trends RSS, Reddit, YouTube Trending, and custom RSS feeds.",
+     "Multi-Scene Script & Visual Director: Uses Gemini, Groq, or OpenAI (plus a built-in zero-key fallback director) to write a 30–50s vertical script and break it into 6–10 visual s…",
+     "Original AI Visuals & Motion:",
+     "Voiceover, Kinetic Captions & Audio Mix: Built-in Edge-TTS (free) + optional ElevenLabs, word-level timestamps via faster-whisper, burned-in animated ASS captions, and procedura…",
+     "Human-Like Scheduler & Multi-Platform Uploader: Randomized jitter intervals, peak-window targeting, and retry-queued uploads for YouTube Data API v3, TikTok Content Posting API,…",
+     "Autonomous Comment Responder: Polls recent posts, filters spam, and posts persona-driven LLM replies (with an optional Manual Approval toggle).",
+     "Strict Dark-Mode Desktop UI & System Tray: Electron + React + TypeScript + Tailwind CSS paired with a Python FastAPI sidecar. Runs silently in the Windows System Tray with optio…"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/reelforge-ai/00.webp",
+     "w": 1280,
+     "h": 780
+    },
+    {
+     "src": "/shots/reelforge-ai/01.webp",
+     "w": 1280,
+     "h": 780
     }
    ],
    "videos": []
@@ -1939,6 +2742,197 @@
      "src": "/shots/tafnit/05.webp",
      "w": 630,
      "h": 1400
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "taki-desktop",
+   "description": "Standalone Windows EXE launcher for the classic Taki Flash game, powered by Ruffle.",
+   "url": "https://github.com/dor2500/taki-desktop",
+   "homepage": null,
+   "language": "C#",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-12T19:44:11Z",
+   "createdAt": "2026-12-12T19:26:17Z",
+   "languages": {
+    "C#": 3170,
+    "PowerShell": 1275
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Taki Desktop v1.0.0",
+    "date": "2026-12-12T19:26:39Z",
+    "url": "https://github.com/dor2500/taki-desktop/releases/tag/v1.0.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "Standalone Windows .exe wrapper for the classic Hebrew Taki Flash game (טאקי.swf), powered by Ruffle.",
+    "bullets": [
+     "Single-file .exe — No Flash Player, browser, or extra installation required.",
+     "Zero console window — Launches directly into the game window (1004×623, --no-gui).",
+     "Persistent saves — Game data is stored cleanly under %LOCALAPPDATA%\\TakiDesktop\\saves.",
+     "Automated builds — Includes a PowerShell build script and GitHub Actions workflow."
+    ]
+   },
+   "images": [],
+   "videos": []
+  },
+  {
+   "name": "talking-tom-hebrew",
+   "description": "Talking Tom Cat 2.7 - Full Hebrew translation, built-in Israeli Ars Mode (TTS + speech bubble), and modern Android compatibility",
+   "url": "https://github.com/dor2500/talking-tom-hebrew",
+   "homepage": null,
+   "language": "Java",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-12T14:29:00Z",
+   "createdAt": "2026-12-12T14:03:36Z",
+   "languages": {
+    "Java": 15131,
+    "PowerShell": 2358
+   },
+   "release": {
+    "tag": "v3.7.2.28-hebrew-arm64-v3",
+    "name": "טום המדבר 3.7.2.28 v3 (Pixel 10 Pro XL) - מצב ערס ישיר (בלי חזרה) + אפס פרסומות",
+    "date": "2026-12-12T14:29:01Z",
+    "url": "https://github.com/dor2500/talking-tom-hebrew/releases/tag/v3.7.2.28-hebrew-arm64-v3",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "גרסה משופרת, מתורגמת לעברית מלאה ומותאמת לאנדרואיד מודרני של טום המדבר (Talking Tom Cat 2.7) — כולל מצב ערס מובנה שמגיב אליכם אחרי כל משפט בעברית עם בועת דיבור וקול TTS!",
+    "bullets": [
+     "תרגום של 295 מחרוזות ממשק, תפריטים, הגדרות, בקרת הורים, התראות ושם האפליקציה (\"טום המדבר\") ב-values, values-iw ו-values-he.",
+     "תרגום דפי המידע הפנימיים (assets/info/about.html) עם תמיכת dir=\"rtl\"."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/talking-tom-hebrew/00.webp",
+     "w": 1344,
+     "h": 756
+    },
+    {
+     "src": "/shots/talking-tom-hebrew/01.webp",
+     "w": 1344,
+     "h": 756
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "tavern-roulette",
+   "description": "Tavern Roulette - Android Jetpack Compose party drinking game with QR local multiplayer and GitHub Releases OTA updates",
+   "url": "https://github.com/dor2500/tavern-roulette",
+   "homepage": null,
+   "language": "Kotlin",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-10T07:14:23Z",
+   "createdAt": "2026-12-10T07:09:51Z",
+   "languages": {
+    "Kotlin": 189160,
+    "PowerShell": 734
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Tavern Roulette v1.0.0",
+    "date": "2026-12-10T07:11:11Z",
+    "url": "https://github.com/dor2500/tavern-roulette/releases/tag/v1.0.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "A high-energy, underground tavern party game built in Kotlin + Jetpack Compose + Canvas, designed for groups of 2–8 friends sitting around a table. Features tactile Shot-Revolver physics, procedural audio & haptics, 60 built-in Hebrew/English party prompts, local Wi-Fi/Hotspot QR multiplayer, and GitHub Releases OTA auto-updates.",
+    "bullets": [
+     "Dark Mahogany & Pub-Neon Theme: Custom Jetpack Compose Canvas table with wood grain, spilled drink rings, tension-reactive neon rim glow, radial 2–8 player seats with animated s…",
+     "Tactile Shot-Revolver Cylinder: Swipe-to-spin 6, 8, or 12-chamber cylinder with realistic angular velocity deceleration, chamber-snap ticks, and a Hold-to-Pull Trigger mechanic …",
+     "Out-of-the-Box Synthesized Audio: Procedural 16-bit PCM WAV generation loaded into SoundPool for cylinder ticks, empty clicks, shot blasts, glass clinks, heartbeat, and celebrat…"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/tavern-roulette/00.webp",
+     "w": 756,
+     "h": 1344
+    },
+    {
+     "src": "/shots/tavern-roulette/01.webp",
+     "w": 756,
+     "h": 1344
+    },
+    {
+     "src": "/shots/tavern-roulette/02.webp",
+     "w": 756,
+     "h": 1344
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "templerun-hebrew-mod",
+   "description": "Hebrew translation + visual restyle patcher for your own copy of Temple Run (Android). No game files included.",
+   "url": "https://github.com/dor2500/templerun-hebrew-mod",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-07T08:07:07Z",
+   "createdAt": "2026-12-05T21:59:33Z",
+   "languages": {
+    "Python": 114266,
+    "JavaScript": 19574,
+    "C#": 13525,
+    "PowerShell": 7904,
+    "CSS": 4325,
+    "HTML": 3505,
+    "Java": 1321,
+    "Batchfile": 91
+   },
+   "release": {
+    "tag": "v2.5.0",
+    "name": "טמבל רץ 2.5.0 (ללא האטה + טקסטורות 3D לאלזה/הפלאש/סופרמן/לופי)",
+    "date": "2026-12-06T16:16:28Z",
+    "url": "https://github.com/dor2500/templerun-hebrew-mod/releases/tag/v2.5.0",
+    "assets": 2
+   },
+   "readme": {
+    "summary": "A patcher that turns your own copy of Temple Run (Android, v1.44.0) into a Hebrew version with a slightly refreshed look.",
+    "bullets": [
+     "the patch scripts (Python)",
+     "the Hebrew translation, keyed by string IDs"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/templerun-hebrew-mod/00.webp",
+     "w": 432,
+     "h": 920
+    },
+    {
+     "src": "/shots/templerun-hebrew-mod/01.webp",
+     "w": 432,
+     "h": 920
+    },
+    {
+     "src": "/shots/templerun-hebrew-mod/02.webp",
+     "w": 432,
+     "h": 920
+    },
+    {
+     "src": "/shots/templerun-hebrew-mod/03.webp",
+     "w": 432,
+     "h": 920
+    },
+    {
+     "src": "/shots/templerun-hebrew-mod/04.webp",
+     "w": 1200,
+     "h": 533
+    },
+    {
+     "src": "/shots/templerun-hebrew-mod/05.webp",
+     "w": 780,
+     "h": 300
     }
    ],
    "videos": []
@@ -2379,6 +3373,81 @@
      "src": "/shots/WinFlexSetupModern/01.webp",
      "w": 1203,
      "h": 1400
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "YosefhalpAdBloker",
+   "description": "YosefhalpAdBloker - Network-wide DNS AdBlocker (AdGuard Home + Pi-hole Tools) for Linux & Windows",
+   "url": "https://github.com/dor2500/YosefhalpAdBloker",
+   "homepage": null,
+   "language": "TypeScript",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-09T17:19:23Z",
+   "createdAt": "2026-12-08T20:49:04Z",
+   "languages": {
+    "TypeScript": 3593075,
+    "Go": 2597245,
+    "CSS": 616221,
+    "Shell": 76831,
+    "JavaScript": 41024,
+    "Dockerfile": 15216,
+    "HTML": 8726,
+    "Makefile": 5488,
+    "PowerShell": 1174
+   },
+   "release": {
+    "tag": "v1.0.5",
+    "name": "YosefhalpAdBloker v1.0.5 (Unified Command OS Dashboard)",
+    "date": "2026-12-09T17:20:13Z",
+    "url": "https://github.com/dor2500/YosefhalpAdBloker/releases/tag/v1.0.5",
+    "assets": 4
+   },
+   "readme": {
+    "summary": "",
+    "bullets": [
+     "YosefhalpAdBloker Custom Branding: Custom emblem, favicon, login screen, dashboard hero banner, and footer badge.",
+     "Full Hebrew (עברית + RTL) & Multilingual Support: Built-in Hebrew translation (he) with automatic RTL layout alongside 35+ languages.",
+     "Domain Inspector (pihole -q): Test any domain (A, AAAA, CNAME, TXT) against active blocklists, allowlists, and custom rules without sending a live DNS query — plus one-click Blo…",
+     "Teleporter (Backup & Restore): Export and restore custom rules, blocklists, allowlists, DNS rewrites, and upstream DNS settings in a portable JSON bundle (yosefhalp-teleporter-b…",
+     "Gravity Hub: One-click installation of popular Pi-hole & AdGuard blocklists (StevenBlack Unified Hosts, HaGeZi Multi PRO, OISD Big, Firebog / AdGuard DNS).",
+     "Live DNS Tail (pihole -t): Real-time auto-refreshing DNS query stream with color-coded Blocked / Cached / Allowed badges and instant Block/Allow actions.",
+     "System Telemetry & Cache Controls: Live CPU, RAM, Goroutines, Uptime, one-click Flush DNS Cache (pihole restartdns), Update Gravity Lists (pihole -g), and Quick Regex Rule Build…",
+     "Home Control Suite: Home Bedtime & Study Mode (timed network-wide distraction block with auto-restore), LAN Device Scanner & Wake-on-LAN (WoL) magic-packet sender, and Smart Hom…"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/YosefhalpAdBloker/00.webp",
+     "w": 1359,
+     "h": 1400
+    },
+    {
+     "src": "/shots/YosefhalpAdBloker/01.webp",
+     "w": 1359,
+     "h": 1400
+    },
+    {
+     "src": "/shots/YosefhalpAdBloker/02.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/YosefhalpAdBloker/03.webp",
+     "w": 1400,
+     "h": 927
+    },
+    {
+     "src": "/shots/YosefhalpAdBloker/04.webp",
+     "w": 1400,
+     "h": 927
+    },
+    {
+     "src": "/shots/YosefhalpAdBloker/05.webp",
+     "w": 1400,
+     "h": 931
     }
    ],
    "videos": []

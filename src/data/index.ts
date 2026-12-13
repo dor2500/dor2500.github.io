@@ -26,6 +26,16 @@ const TITLES: Record<string, string> = {
   'adguard-plus': 'AdGuard Plus', 'ai-dj-studio': 'AI DJ Studio', 'ai-video-editor': 'AI Video Editor',
   'media-organizer': 'Media Organizer', uptrack: 'UpTrack', 'retro-arcade-il': 'Retro Arcade IL',
   'burgers-il': 'Burgers IL',
+  'airxonix-hd': 'AirXonix HD', 'angry-birds-space-hebrew': 'Angry Birds Space Hebrew',
+  'animal-speak-ai': 'Animal Speak AI', 'geometry-dash-he': 'Geometry Dash Hebrew',
+  gfl: 'Gemini for Linux (GFL)', 'gta-sa-hebrew-azrieli-pack': 'GTA SA Hebrew & Azrieli',
+  'jerusalem-tekoa-weather': 'Jerusalem & Tekoa Weather', 'magical-tetris-hebrew-4k': 'Magical Tetris 4K Hebrew',
+  'moondrop-mm3a-tuner': 'MOONDROP MM3A Tuner', 'naruto-un3-4k-hebrew': 'Naruto UN3 4K Hebrew',
+  'office-installer': 'Office Installer', 'pacman-collection-he': 'Pac-Man Collection Hebrew',
+  'pokemon-platinum-hebrew': 'Pokémon Platinum Hebrew', 'reelforge-ai': 'ReelForge AI',
+  'taki-desktop': 'Taki Desktop', 'talking-tom-hebrew': 'Talking Tom Hebrew',
+  'tavern-roulette': 'Tavern Roulette', 'templerun-hebrew-mod': 'Temple Run Hebrew',
+  YosefhalpAdBloker: 'YosefhalpAdBloker',
 }
 
 export const repos: Repo[] = raw.repos
@@ -66,7 +76,7 @@ export const languageShare = (() => {
   return [...m.entries()].sort((a, b) => b[1] - a[1]).map(([lang, bytes]) => ({ lang, share: bytes / total, repos: counts.get(lang)! }))
 })()
 
-const NOT_FRAMEWORK = new Set(['JavaScript', 'TypeScript', 'Kotlin', 'Java', 'Python', 'C#', 'PowerShell', 'HTML', 'CSS', 'Go', 'GDScript'])
+const NOT_FRAMEWORK = new Set(['JavaScript', 'TypeScript', 'Kotlin', 'Java', 'Python', 'C#', 'C++', 'PowerShell', 'HTML', 'CSS', 'Go', 'GDScript', 'Shell'])
 export const frameworks = (() => {
   const m = new Map<string, number>()
   for (const r of repos) for (const s of r.stack) if (!NOT_FRAMEWORK.has(s)) m.set(s, (m.get(s) ?? 0) + 1)
@@ -75,5 +85,5 @@ export const frameworks = (() => {
 
 export const LANG_COLOR: Record<string, string> = {
   JavaScript: '#f1e05a', Kotlin: '#a97bff', Python: '#3572a5', TypeScript: '#3178c6', 'C#': '#178600',
-  PowerShell: '#5391fe', CSS: '#663399', HTML: '#e34c26', Java: '#b07219', Go: '#00add8', GDScript: '#478cbf',
+  'C++': '#f34b7d', PowerShell: '#5391fe', CSS: '#663399', HTML: '#e34c26', Java: '#b07219', Go: '#00add8', GDScript: '#478cbf',
 }
