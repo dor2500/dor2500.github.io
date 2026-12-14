@@ -269,6 +269,11 @@ export const CURATED: Record<string, Curated> = {
     platforms: ['web'], stack: ['JavaScript', 'HTML', 'CSS'],
     mockup: { kind: 'dashboard', title: 'Retro Arcade IL' },
   },
+  finjana: {
+    category: 'games', wide: true,
+    tagline: { en: 'A Hebrew mind-reading game: a coffee-reading grandma guesses what you are thinking of', he: 'משחק ניחושים בעברית: סבתא שקוראת בקפה ומגלה על מה חשבתם' },
+    platforms: ['web'], stack: ['JavaScript', 'SVG', 'Web Audio'],
+  },
   'minesweeper-ultra-4k': {
     category: 'games',
     tagline: { en: 'Minesweeper rebuilt in 4K vector graphics, with an AI solver and six themes', he: 'שולה המוקשים בגרפיקה וקטורית 4K, עם פותר AI ושש ערכות נושא' },

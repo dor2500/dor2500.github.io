@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T18:33:12.112Z",
+ "generatedAt": "2026-12-14T08:05:17.446Z",
  "profile": {
   "login": "dor2500",
   "url": "https://github.com/dor2500",
@@ -791,10 +791,10 @@
    "language": "TypeScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-02T20:29:36Z",
+   "pushedAt": "2026-12-13T18:34:51Z",
    "createdAt": "2026-11-21T14:05:38Z",
    "languages": {
-    "TypeScript": 213224,
+    "TypeScript": 221617,
     "CSS": 18099,
     "JavaScript": 7681,
     "HTML": 2398,
@@ -982,6 +982,72 @@
    "videos": []
   },
   {
+   "name": "finjana",
+   "description": "פינג׳אנה: משחק ניחושים בעברית. סבתא קוראת בקפה ומגלה על מה חשבתם",
+   "url": "https://github.com/dor2500/finjana",
+   "homepage": "https://dor2500.github.io/finjana/",
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [
+    "game",
+    "guessing-game",
+    "hebrew",
+    "javascript"
+   ],
+   "pushedAt": "2026-12-14T08:04:21Z",
+   "createdAt": "2026-12-14T08:00:57Z",
+   "languages": {
+    "JavaScript": 72647,
+    "CSS": 12896,
+    "HTML": 10594
+   },
+   "release": null,
+   "readme": {
+    "summary": "משחק ניחושים בעברית. חושבים על דמות, חיה, מאכל או מקום, עונים על כמה שאלות, וסבתא פינג׳אנה מציצה בבוץ של הקפה ומגלה מה זה.",
+    "bullets": [
+     "530 תשובות בארבעה נושאים: דמויות, חיות, אוכל ומקומות.",
+     "מצב הפוך: היא חושבת על משהו, ואתם שואלים ומנחשים. יש גם חידה יומית.",
+     "אפשר לחזור שאלה אחורה או לתקן כל תשובה קודמת.",
+     "אפשר לראות על מי היא חושבת תוך כדי המשחק, ובסוף מה הסגיר אתכם.",
+     "כשהיא מפסידה, אפשר ללמד אותה. מה שלימדתם נשמר רק בדפדפן שלכם.",
+     "קיצורי מקלדת: 1 עד 5 לתשובות, Backspace לשאלה הקודמת."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/finjana/00.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/finjana/01.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/finjana/02.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/finjana/03.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/finjana/04.webp",
+     "w": 1400,
+     "h": 875
+    },
+    {
+     "src": "/shots/finjana/05.webp",
+     "w": 647,
+     "h": 1400
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "FixyBot",
    "description": null,
    "url": "https://github.com/dor2500/FixyBot",
@@ -1060,9 +1126,9 @@
    "pushedAt": "2026-12-13T18:12:53Z",
    "createdAt": "2026-12-13T13:32:18Z",
    "languages": {
-    "C++": 120924,
+    "C++": 151618,
     "Python": 19585,
-    "PowerShell": 2565,
+    "PowerShell": 3977,
     "Batchfile": 339
    },
    "release": {
@@ -1982,10 +2048,10 @@
    "language": "PowerShell",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-13T18:06:45Z",
+   "pushedAt": "2026-12-13T19:13:21Z",
    "createdAt": "2026-12-13T17:41:50Z",
    "languages": {
-    "PowerShell": 133987
+    "PowerShell": 281611
    },
    "release": null,
    "readme": {
@@ -1996,6 +2062,7 @@
      "src/OfficeCatalog.ps1: versions, editions, apps, add-ons, channels and languages",
      "src/ConfigGenerator.ps1: writes configuration.xml (2013 and later) and config.xml (2007 and 2010)",
      "src/DeploymentEngine.ps1: downloads, checks and runs Microsoft's setup",
+     "src/Strings.ps1: the Hebrew texts, keyed by the English ones",
      "src/MainWindow.xaml, src/GuiController.ps1: the window and its behaviour",
      "docs/capture-screenshots.ps1: regenerates the pictures on this page"
     ]
@@ -2140,7 +2207,7 @@
    "description": "Modern theme, AI assistant and self-repair for the Pi-hole v6 web interface, with full Hebrew (RTL) translation",
    "url": "https://github.com/dor2500/pihole-plus",
    "homepage": null,
-   "language": "Python",
+   "language": "JavaScript",
    "stars": 0,
    "topics": [
     "ai-assistant",
@@ -2149,20 +2216,21 @@
     "pihole",
     "rtl"
    ],
-   "pushedAt": "2026-12-12T22:28:39Z",
+   "pushedAt": "2026-12-14T07:21:04Z",
    "createdAt": "2026-11-28T03:42:26Z",
    "languages": {
-    "Python": 175021,
-    "JavaScript": 156469,
-    "CSS": 73457,
-    "Shell": 8913,
-    "Answer Set Programming": 3375
+    "JavaScript": 244489,
+    "Python": 240419,
+    "CSS": 75005,
+    "Shell": 14748,
+    "Answer Set Programming": 4545,
+    "Dockerfile": 780
    },
    "release": {
-    "tag": "v1.10.0",
-    "name": "Pi-hole Plus 1.10.0",
-    "date": "2026-12-12T22:28:40Z",
-    "url": "https://github.com/dor2500/pihole-plus/releases/tag/v1.10.0",
+    "tag": "v1.14.0",
+    "name": "v1.14.0",
+    "date": "2026-12-14T07:21:06Z",
+    "url": "https://github.com/dor2500/pihole-plus/releases/tag/v1.14.0",
     "assets": 0
    },
    "readme": {
@@ -2173,9 +2241,9 @@
      "🤖 AI assistant: ask \"why doesn't this site load?\", \"which device is the most active?\" or \"anything suspicious today?\". It looks up live data from your Pi-hole (queries, lists, …",
      "🩺 Diagnostics & self-repair: every 10 minutes it checks DNS resolution, services, blocklist age, disk space, memory, the clock, failed system units and Pi-hole's own diagnosis …",
      "🔍 Why is it blocked?: tells you whether a site is really blocked right now. It asks Pi-hole the way a device does and reads what happened to each device. If it is blocked, it g…",
-     "🔐 Face ID / fingerprint login: log in from your phone with a passkey instead of the password. The phone verifies you, the server checks the signature, and no password is stored…",
-     "📺 YouTube without ads on TVs: the server connects to the YouTube app on smart TVs and consoles, mutes ads, presses Skip as soon as it can and jumps over sponsor segments. Insta…",
-     "📲 Phone notifications: free push messages through the ntfy app (no account): a new device joined, the internet dropped or came back, a self-repair ran, an update finished, plus…"
+     "🛡️ Blocking check: in Pi-hole a list protects only the groups it is assigned to, so a TV or a child's tablet in its own group can quietly lose protection. This screen checks wh…",
+     "🤝 Sites with ads: want to support a site, or it breaks without its ads? Type its address and nothing on it is blocked: neither the site nor the ad networks it uses, which are f…",
+     "🔐 Face ID / fingerprint login: log in from your phone with a passkey instead of the password. The phone verifies you, the server checks the signature, and no password is stored…"
     ]
    },
    "images": [
