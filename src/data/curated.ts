@@ -24,6 +24,8 @@ export type Curated = {
   skip?: number[]
   wide?: boolean
   mockup?: Mockup
+  /** Trailer with sound, played inside the project dialog. */
+  trailer?: { src: string; poster: string }
 }
 
 export const CATEGORIES: { id: Category | 'all'; label: L10n }[] = [
@@ -271,6 +273,7 @@ export const CURATED: Record<string, Curated> = {
   },
   finjana: {
     category: 'games', wide: true,
+    trailer: { src: '/shots/finjana/trailer.mp4', poster: '/shots/finjana/trailer.webp' },
     tagline: { en: 'A Hebrew mind-reading game: a coffee-reading grandma guesses what you are thinking of', he: 'משחק ניחושים בעברית: סבתא שקוראת בקפה ומגלה על מה חשבתם' },
     platforms: ['web'], stack: ['JavaScript', 'SVG', 'Web Audio'],
   },

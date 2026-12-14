@@ -42,7 +42,7 @@ function readmeImages(md, repo, branch) {
   const found = []
   for (const m of md.matchAll(/!\[[^\]]*\]\(\s*<?([^)\s>]+)>?[^)]*\)|<img[^>]+src=["']([^"']+)["']/gi)) found.push(m[1] || m[2])
   return [...new Set(found)]
-    .filter((u) => /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(u) && !/shields\.io|badge|my\.home-assistant|icon|logo|avatar/i.test(u))
+    .filter((u) => /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(u) && !/shields\.io|badge|my\.home-assistant|icon|logo|avatar|poster/i.test(u))
     .map((u) => {
       if (/^https?:/.test(u)) return u.replace(/github\.com\/([^/]+)\/([^/]+)\/(?:blob|raw)\//, 'raw.githubusercontent.com/$1/$2/')
       return `https://raw.githubusercontent.com/${USER}/${repo}/${branch}/${u.replace(/^\.?\//, '')}`

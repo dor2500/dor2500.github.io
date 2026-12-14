@@ -23,6 +23,7 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
   const [i, setI] = useState(0)
   const [d, setD] = useState(1)
   const shots = repo.shots
+  const [playing, setPlaying] = useState(false)
 
   useEffect(() => {
     const prev = document.activeElement as HTMLElement | null
@@ -32,6 +33,7 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
     panel.current?.querySelector<HTMLElement>('[data-autofocus]')?.focus()
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose()
+      else if (e.target instanceof HTMLVideoElement) return
       else if (shots.length > 1 && e.key === 'ArrowRight') { setD(1); setI((x) => (x + 1) % shots.length) }
       else if (shots.length > 1 && e.key === 'ArrowLeft') { setD(-1); setI((x) => (x - 1 + shots.length) % shots.length) }
     }
@@ -89,7 +91,13 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
             {/* Shares a layoutId with the card's preview, so the picture grows out of the card. */}
             <motion.div layoutId={morph ? `media-${repo.name}` : undefined} transition={{ type: 'spring', duration: 0.5, bounce: 0.1 }}
               className="relative z-10 aspect-[16/9] overflow-hidden border-b border-line bg-s2">
-              {repo.mockup || !shots.length ? (
+              {playing && repo.trailer ? (
+                <>
+                  <video className="absolute inset-0 size-full bg-black object-contain" src={repo.trailer.src} poster={repo.trailer.poster} controls autoPlay playsInline
+                    aria-label={pick({ en: `${repo.title} trailer, in Hebrew with captions`, he: `הטריילר של ${repo.title}, עם כתוביות` })} />
+                  <button type="button" onClick={() => setPlaying(false)} className="absolute top-3 start-3 rounded-full bg-ink/80 px-4 py-2 text-sm font-medium backdrop-blur hover:bg-s3">{pick({ en: 'Back to screenshots', he: 'חזרה לתמונות' })}</button>
+                </>
+              ) : repo.mockup || !shots.length ? (
                 repo.mockup && <><Mockup m={repo.mockup} large /><p className="absolute bottom-3 start-4 text-xs text-muted">{t('conceptPreview')}</p></>
               ) : (
                 <>
@@ -98,6 +106,12 @@ function Dialog({ repo, morph, onClose }: { repo: Repo; morph: boolean; onClose:
                       className="absolute inset-0 size-full object-contain"
                       custom={d} variants={slide} initial="enter" animate="center" exit="exit" transition={{ duration: 0.35, ease: EASE }} />
                   </AnimatePresence>
+                  {repo.trailer && (
+                    <button type="button" onClick={() => setPlaying(true)} className="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-ember px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-ember-2 active:scale-95">
+                      <svg aria-hidden viewBox="0 0 16 16" className="size-4" fill="currentColor"><path d="M4 2.5v11l9-5.5z" /></svg>
+                      {pick({ en: 'Watch the trailer', he: 'לצפות בטריילר' })}
+                    </button>
+                  )}
                   {shots.length > 1 && (
                     <div className="absolute bottom-3 end-3 flex items-center gap-1 rounded-lg bg-ink/80 p-1 backdrop-blur" dir="ltr">
                       <button type="button" onClick={() => step(-1)} aria-label={t('prev')} className="grid size-8 place-items-center rounded-md hover:bg-s3 active:scale-95">
