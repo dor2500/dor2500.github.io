@@ -25,7 +25,7 @@ const TITLES: Record<string, string> = {
   klidim: 'Klidim', finjana: 'Finjana', 'crossbridge-sync': 'CrossBridge Sync', 'pihole-plus': 'Pi-hole Plus',
   'adguard-plus': 'AdGuard Plus', 'ai-dj-studio': 'AI DJ Studio', 'ai-video-editor': 'AI Video Editor',
   'media-organizer': 'Media Organizer', uptrack: 'UpTrack', 'retro-arcade-il': 'Retro Arcade IL',
-  'burgers-il': 'Burgers IL',
+  'burgers-il': 'Burgers IL', 'strawberry-games': 'Strawberry Games',
   'airxonix-hd': 'AirXonix HD', 'angry-birds-space-hebrew': 'Angry Birds Space Hebrew',
   'animal-speak-ai': 'Animal Speak AI', 'geometry-dash-he': 'Geometry Dash Hebrew',
   gfl: 'Gemini for Linux (GFL)', 'gta-sa-hebrew-azrieli-pack': 'GTA SA Hebrew & Azrieli',

@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T06:05:11.474Z",
+ "generatedAt": "2026-12-20T07:36:59.056Z",
  "profile": {
   "login": "dor2500",
   "url": "https://github.com/dor2500",
   "avatar": "https://avatars.githubusercontent.com/u/50528935?v=4",
-  "followers": 10,
+  "followers": 11,
   "since": "2019-05-11T19:08:34Z"
  },
  "repos": [
@@ -792,7 +792,7 @@
    "language": "TypeScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-20T00:35:39Z",
+   "pushedAt": "2026-12-20T06:05:25Z",
    "createdAt": "2026-11-21T14:05:38Z",
    "languages": {
     "TypeScript": 223968,
@@ -1608,7 +1608,7 @@
    "url": "https://github.com/dor2500/israel-tv-plus",
    "homepage": "https://dor2500.github.io/israel-tv-plus/",
    "language": "JavaScript",
-   "stars": 20,
+   "stars": 21,
    "topics": [
     "android-tv",
     "hebrew",
@@ -2891,7 +2891,7 @@
    "pushedAt": "2026-12-20T06:03:20Z",
    "createdAt": "2026-11-12T05:39:31Z",
    "languages": {
-    "Rust": 535739,
+    "Rust": 557350,
     "PowerShell": 10658
    },
    "release": {
@@ -2935,6 +2935,49 @@
      "src": "/shots/Stratum/05.webp",
      "w": 1400,
      "h": 936
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "strawberry-games",
+   "description": "🍓 משחקי התות: כל המשחקים והמודים של dor2500 באתר אחד, עם רולטת התות ומשחק קוף התותים",
+   "url": "https://github.com/dor2500/strawberry-games",
+   "homepage": "https://dor2500.github.io/strawberry-games/",
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [
+    "arcade",
+    "games",
+    "github-pages",
+    "hebrew"
+   ],
+   "pushedAt": "2026-12-20T07:22:41Z",
+   "createdAt": "2026-12-20T06:09:55Z",
+   "languages": {
+    "JavaScript": 34062,
+    "CSS": 16436,
+    "HTML": 6302
+   },
+   "release": null,
+   "readme": {
+    "summary": "הארקייד של dor2500: כל המשחקים, המודים בעברית והרימאסטרים שלי ב-GitHub, באתר אחד.",
+    "bullets": [
+     "24 משחקים עם צילומי מסך, תיאור, קישור להורדה ולקוד. חלקם משחקים ישר בדפדפן.",
+     "סינון וחיפוש: שחקו עכשיו, מודים בעברית, מקוריים, רטרו, לפי פלטפורמה, ומועדפים שנשמרים בדפדפן.",
+     "🎲 רולטת התות: מכונת מזל שבוחרת משחק אקראי (או לחצו R).",
+     "🐒 קוף התותים: משחק קטן ומקורי. תפסו תותים, התחמקו מקוקוסים, ושברו את השיא.",
+     "נתונים חיים מגיטהאב: כוכבים ומתי כל פרויקט עודכן.",
+     "אספן תותים: לחצו על התות הגדולה ופתחו הישגים.",
+     "צלילי 8 ביט שנוצרים בקוד, כרטיסים בתלת-ממד, וגשם תותים שבורח מהעכבר.",
+     "↑ ↑ ↓ ↓ ← → ← → B A 🤫"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/strawberry-games/00.webp",
+     "w": 1200,
+     "h": 630
     }
    ],
    "videos": []
@@ -3366,20 +3409,20 @@
    "language": "Rust",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-19T22:12:58Z",
+   "pushedAt": "2026-12-20T06:07:08Z",
    "createdAt": "2026-12-16T15:32:06Z",
    "languages": {
-    "Rust": 97103,
+    "Rust": 108735,
     "C#": 82122,
     "PowerShell": 4761,
     "Python": 2788,
     "Inno Setup": 2025
    },
    "release": {
-    "tag": "v3.0.0",
-    "name": "TwinAudio v3.0.0 (Redesigned UI)",
-    "date": "2026-12-19T22:12:59Z",
-    "url": "https://github.com/dor2500/TwinAudio/releases/tag/v3.0.0",
+    "tag": "v3.1.0",
+    "name": "TwinAudio v3.1.0 (Per-Device EQ)",
+    "date": "2026-12-20T06:07:09Z",
+    "url": "https://github.com/dor2500/TwinAudio/releases/tag/v3.1.0",
     "assets": 1
    },
    "readme": {
