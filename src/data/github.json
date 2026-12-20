@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T08:05:17.446Z",
+ "generatedAt": "2026-12-20T00:34:48.018Z",
  "profile": {
   "login": "dor2500",
   "url": "https://github.com/dor2500",
   "avatar": "https://avatars.githubusercontent.com/u/50528935?v=4",
-  "followers": 9,
+  "followers": 10,
   "since": "2019-05-11T19:08:34Z"
  },
  "repos": [
@@ -496,17 +496,18 @@
    "url": "https://github.com/dor2500/burgers-il",
    "homepage": "https://dor2500.github.io/burgers-il/",
    "language": "JavaScript",
-   "stars": 0,
+   "stars": 1,
    "topics": [],
-   "pushedAt": "2026-12-13T11:00:40Z",
+   "pushedAt": "2026-12-19T11:03:30Z",
    "createdAt": "2026-11-26T17:29:45Z",
    "languages": {
-    "JavaScript": 420646,
-    "CSS": 156289,
-    "HTML": 39676,
-    "Python": 19741,
+    "JavaScript": 455222,
+    "CSS": 201030,
+    "HTML": 44133,
+    "Python": 21922,
     "Java": 16920,
-    "Shell": 4675
+    "PowerShell": 8146,
+    "Shell": 5042
    },
    "release": {
     "tag": "android-v1.0.0",
@@ -523,9 +524,9 @@
      "הכי נצפים: הטופ 10 של הערוץ לפי צפיות.",
      "בורגר-בוט 💬: צ׳אט שרץ כולו בדפדפן, בלי מודל AI ובלי מפתחות.",
      "עונה על שאלות על העמוד (מי, כמה, הסדרה, התחרות, מפגשים) ועל המבורגרים (מידות עשייה, סמאש, גבינות, כשרות…).",
+     "2026 בהמבורגרים — סיכום השנה בסטורי שמתקדם בהקשה (הסרטון הכי נצפה, העיר, החודש, חו״ל, והשנה שלכם באתר), ו־היום בשנים קודמות — מה עלה בתאריך הזה בשנים קודמות (wrapped.js).",
      "ממליץ על מקומות מתוך הסרטונים של הערוץ, וזוכר את המקום מהשאלה הקודמת.",
-     "על ״מה אתה חושב על X?״ הוא מוצא את הסרטונים של המקום ומסכם מה נאמר בהם: הרושם, השורה התחתונה, מה הוזמן, המחיר וציטוטים.",
-     "כשאין תשובה אצל BURGERS.IL הוא מחפש ב-OpenStreetMap ובוויקיפדיה, ומסמן בבירור: ״מידע זה לא אומת על ידי חבר המושבעים של הבורגריסטים״."
+     "על ״מה אתה חושב על X?״ הוא מוצא את הסרטונים של המקום ומסכם מה נאמר בהם: הרושם, השורה התחתונה, מה הוזמן, המחיר וציטוטים."
     ]
    },
    "images": [],
@@ -791,13 +792,13 @@
    "language": "TypeScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-13T18:34:51Z",
+   "pushedAt": "2026-12-19T12:02:06Z",
    "createdAt": "2026-11-21T14:05:38Z",
    "languages": {
-    "TypeScript": 221617,
+    "TypeScript": 223357,
     "CSS": 18099,
-    "JavaScript": 7681,
-    "HTML": 2398,
+    "JavaScript": 7688,
+    "HTML": 2648,
     "Shell": 338
    },
    "release": null,
@@ -806,6 +807,58 @@
     "bullets": []
    },
    "images": [],
+   "videos": []
+  },
+  {
+   "name": "dorverse-minecraft-mod",
+   "description": "מוד מיינקראפט בעברית מלאה (Fabric 1.20.1) + TTS בעברית המבוסס על כל המשחקים של dor2500 ב-GitHub",
+   "url": "https://github.com/dor2500/dorverse-minecraft-mod",
+   "homepage": null,
+   "language": "Java",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-16T06:38:52Z",
+   "createdAt": "2026-12-16T06:09:24Z",
+   "languages": {
+    "Java": 144297
+   },
+   "release": {
+    "tag": "v2.1.0",
+    "name": "DorVerse v2.1.0 — מהדורת האיסטר-אגגס הסודיים!",
+    "date": "2026-12-16T06:38:53Z",
+    "url": "https://github.com/dor2500/dorverse-minecraft-mod/releases/tag/v2.1.0",
+    "assets": 2
+   },
+   "readme": {
+    "summary": "",
+    "bullets": [
+     "🎬 טריילר רשמי בעברית: docs/dorversetrailerhe.mp4",
+     "🕹️ 4 משחקים אמיתיים לשחק בתוך מיינקראפט! (דרך מכונת הארקייד הנוסטלגית או קונסולת ארקייד ניידת — עם פרסי יהלומים ופריטים אמיתיים!):",
+     "סוניק אולטימייט (sonic-flash-he) — ריצה, קפיצות ואיסוף טבעות!",
+     "שולה המוקשים אולטרה (minesweeper-ultra-4k) — לוח 8x8 אמיתי עם דגלים וניטרול!",
+     "פרוט נינג'ה (fruit-ninja-he) — חיתוך פירות ו-RTX GPUs באוויר עם העכבר!",
+     "אייסי טאוור (icy-tower-mario-he-4k) — טיפוס על פלטפורמות נעות!",
+     "שרביט שבירת הקוד (גליץ' מטריקס) (nebula-ide / ExeLat-PoC): מזמן ברק והופך את הקרקע לעופרות נדירות.",
+     "מפתח רכב-על GTA עזריאלי (gta-sa-hebrew-azrieli-pack): זינוק טורבו קדימה עם להבות והדף!"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/dorverse-minecraft-mod/00.webp",
+     "w": 1344,
+     "h": 756
+    },
+    {
+     "src": "/shots/dorverse-minecraft-mod/01.webp",
+     "w": 1344,
+     "h": 756
+    },
+    {
+     "src": "/shots/dorverse-minecraft-mod/02.webp",
+     "w": 1344,
+     "h": 756
+    }
+   ],
    "videos": []
   },
   {
@@ -994,12 +1047,13 @@
     "hebrew",
     "javascript"
    ],
-   "pushedAt": "2026-12-14T08:04:21Z",
+   "pushedAt": "2026-12-14T08:32:54Z",
    "createdAt": "2026-12-14T08:00:57Z",
    "languages": {
-    "JavaScript": 72647,
-    "CSS": 12896,
-    "HTML": 10594
+    "JavaScript": 75806,
+    "HTML": 41813,
+    "Python": 13047,
+    "CSS": 12896
    },
    "release": null,
    "readme": {
@@ -1107,6 +1161,68 @@
     ]
    },
    "images": [],
+   "videos": []
+  },
+  {
+   "name": "fruit-ninja-he",
+   "description": "Fruit Ninja 3.98.6 in Hebrew with GPUs (סם אלטמן נינג'ה)",
+   "url": "https://github.com/dor2500/fruit-ninja-he",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-16T06:59:58Z",
+   "createdAt": "2026-12-15T11:13:05Z",
+   "languages": {
+    "Python": 107235
+   },
+   "release": {
+    "tag": "v4.1.0",
+    "name": "פדיקור לסם אלטמן v4.1.0 (סם אלטמן בוכה + כפתור עדכונים)",
+    "date": "2026-12-16T06:59:58Z",
+    "url": "https://github.com/dor2500/fruit-ninja-he/releases/tag/v4.1.0",
+    "assets": 6
+   },
+   "readme": {
+    "summary": "A personal build of Fruit Ninja 3.98.6 (908125, arm64): - the whole game is translated into Hebrew; - the classic fruits are graphics cards (original art drawn by tools/gpu.py); - the name and logo are \"סם אלטמן נינג'ה\".",
+    "bullets": [
+     "the whole game is translated into Hebrew;",
+     "the classic fruits are graphics cards (original art drawn by tools/gpu.py);",
+     "the name and logo are \"סם אלטמן נינג'ה\"."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/fruit-ninja-he/00.webp",
+     "w": 1400,
+     "h": 630
+    },
+    {
+     "src": "/shots/fruit-ninja-he/01.webp",
+     "w": 1400,
+     "h": 630
+    },
+    {
+     "src": "/shots/fruit-ninja-he/02.webp",
+     "w": 1400,
+     "h": 630
+    },
+    {
+     "src": "/shots/fruit-ninja-he/03.webp",
+     "w": 1400,
+     "h": 630
+    },
+    {
+     "src": "/shots/fruit-ninja-he/04.webp",
+     "w": 1400,
+     "h": 630
+    },
+    {
+     "src": "/shots/fruit-ninja-he/05.webp",
+     "w": 1400,
+     "h": 630
+    }
+   ],
    "videos": []
   },
   {
@@ -1354,6 +1470,68 @@
    "videos": []
   },
   {
+   "name": "ibn-gabirol-light-rail-mod",
+   "description": "Subway Surfers 3.73.0 mod - Ibn Gabirol Light Rail Station (Dankal Green Line) with scripts, before/after images, and Hebrew localization research",
+   "url": "https://github.com/dor2500/ibn-gabirol-light-rail-mod",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-15T10:41:35Z",
+   "createdAt": "2026-12-15T08:56:01Z",
+   "languages": {
+    "Python": 28238
+   },
+   "release": {
+    "tag": "v2.1.0",
+    "name": "v2.1.0 - רכבות נוסעים קלות + דרום ת״א ואבן גבירול",
+    "date": "2026-12-15T10:41:36Z",
+    "url": "https://github.com/dor2500/ibn-gabirol-light-rail-mod/releases/tag/v2.1.0",
+    "assets": 4
+   },
+   "readme": {
+    "summary": "מוד מותאם אישית למשחק Subway Surfers (גרסה 3.73.0) בהשראת הרכבת הקלה בתל אביב (דנקל – הקו הירוק, תחנת אבן גבירול).",
+    "bullets": [
+     "scripts/buildtextures.py — יצירת שלט התחנה בעברית וצביעה מחדש של אטלס הרכבות והמסילה.",
+     "scripts/buildmodapk.py — עדכון resources.arsc, הזרקת הטקסטורות לבאנדלים ואיחוד ספריות arm64-v8a.",
+     "scripts/inspect.py — סקריפטים לבדיקת באנדלים, גופנים ומטא-דאטה של Unity/IL2CPP."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/ibn-gabirol-light-rail-mod/00.webp",
+     "w": 630,
+     "h": 1400
+    },
+    {
+     "src": "/shots/ibn-gabirol-light-rail-mod/01.webp",
+     "w": 630,
+     "h": 1400
+    },
+    {
+     "src": "/shots/ibn-gabirol-light-rail-mod/02.webp",
+     "w": 512,
+     "h": 512
+    },
+    {
+     "src": "/shots/ibn-gabirol-light-rail-mod/03.webp",
+     "w": 512,
+     "h": 512
+    },
+    {
+     "src": "/shots/ibn-gabirol-light-rail-mod/04.webp",
+     "w": 512,
+     "h": 512
+    },
+    {
+     "src": "/shots/ibn-gabirol-light-rail-mod/05.webp",
+     "w": 512,
+     "h": 512
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "icy-tower-mario-he-4k",
    "description": "Icy Tower 1.3.1 - Super Mario Edition, Hebrew, 4K (unofficial fan mod)",
    "url": "https://github.com/dor2500/icy-tower-mario-he-4k",
@@ -1430,7 +1608,7 @@
    "url": "https://github.com/dor2500/israel-tv-plus",
    "homepage": "https://dor2500.github.io/israel-tv-plus/",
    "language": "JavaScript",
-   "stars": 16,
+   "stars": 20,
    "topics": [
     "android-tv",
     "hebrew",
@@ -1443,12 +1621,12 @@
     "tizen",
     "webos"
    ],
-   "pushedAt": "2026-12-12T17:11:41Z",
+   "pushedAt": "2026-12-15T22:02:02Z",
    "createdAt": "2026-10-23T08:32:40Z",
    "languages": {
-    "JavaScript": 1442608,
+    "JavaScript": 1432258,
     "Kotlin": 972390,
-    "Python": 833447,
+    "Python": 836558,
     "CSS": 290003,
     "PowerShell": 113151,
     "HTML": 66853,
@@ -1462,11 +1640,11 @@
     "TypeScript": 266
    },
    "release": {
-    "tag": "v4.9.1",
-    "name": "Israel TV+ v4.9.1",
-    "date": "2026-12-12T17:12:11Z",
-    "url": "https://github.com/dor2500/israel-tv-plus/releases/tag/v4.9.1",
-    "assets": 11
+    "tag": "v4.9.8",
+    "name": "Israel TV+ v4.9.8",
+    "date": "2026-12-15T22:02:34Z",
+    "url": "https://github.com/dor2500/israel-tv-plus/releases/tag/v4.9.8",
+    "assets": 18
    },
    "readme": {
     "summary": "ערוצי טלוויזיה ותחנות רדיו ישראליות בשידור חי – לטלוויזיה (LG, סמסונג, Android TV), לאנדרואיד, למחשב, לדפדפן ול-Stremio. 434 ערוצים ותחנות, 136 תחנות רדיו ו-158 סדרות VOD: ערוצי ישראל, ילדים בעברית, חדשות, סרטים, ספורט, אוכל ובישול, טיולים, מדע, כלכלה, קומדיה, דוקו, מוזיקה וערוצים מכל העולם עם דיבוב חי לעברית. באנדרואיד (טלפון וטאבלט): אפליקציה מקורית ב-Jetpack Compose – כרטיסי פוסטר, נגן נקי וטשטוש זכוכית של Mate…",
@@ -1621,20 +1799,20 @@
     "tonejs",
     "windows"
    ],
-   "pushedAt": "2026-11-29T22:05:40Z",
+   "pushedAt": "2026-12-18T19:33:40Z",
    "createdAt": "2026-11-23T18:17:10Z",
    "languages": {
-    "TypeScript": 192133,
+    "TypeScript": 207432,
     "CSS": 37948,
     "Java": 1290,
     "HTML": 614
    },
    "release": {
-    "tag": "v1.0.3",
-    "name": "קלידים 1.0.3 · מצב ארקייד, המרת MP3 מהירה ו-2 שירים חדשים",
-    "date": "2026-11-29T22:05:40Z",
-    "url": "https://github.com/dor2500/klidim/releases/tag/v1.0.3",
-    "assets": 3
+    "tag": "v2.0.3",
+    "name": "Klidim 2.0.3",
+    "date": "2026-12-18T19:33:41Z",
+    "url": "https://github.com/dor2500/klidim/releases/tag/v2.0.3",
+    "assets": 2
    },
    "readme": {
     "summary": "כל שורה במקלדת היא סולם שעולה משמאל לימין ומתחילה ב\"דו\". כל שורה גבוהה באוקטבה מהשורה שמתחתיה:",
@@ -2207,7 +2385,7 @@
    "description": "Modern theme, AI assistant and self-repair for the Pi-hole v6 web interface, with full Hebrew (RTL) translation",
    "url": "https://github.com/dor2500/pihole-plus",
    "homepage": null,
-   "language": "JavaScript",
+   "language": "HTML",
    "stars": 0,
    "topics": [
     "ai-assistant",
@@ -2216,21 +2394,23 @@
     "pihole",
     "rtl"
    ],
-   "pushedAt": "2026-12-14T07:21:04Z",
+   "pushedAt": "2026-12-18T09:18:24Z",
    "createdAt": "2026-11-28T03:42:26Z",
    "languages": {
-    "JavaScript": 244489,
-    "Python": 240419,
-    "CSS": 75005,
+    "HTML": 345150,
+    "Python": 276024,
+    "JavaScript": 271017,
+    "CSS": 75713,
     "Shell": 14748,
+    "PowerShell": 14268,
     "Answer Set Programming": 4545,
     "Dockerfile": 780
    },
    "release": {
-    "tag": "v1.14.0",
-    "name": "v1.14.0",
-    "date": "2026-12-14T07:21:06Z",
-    "url": "https://github.com/dor2500/pihole-plus/releases/tag/v1.14.0",
+    "tag": "v1.19.1",
+    "name": "v1.19.1",
+    "date": "2026-12-18T09:18:25Z",
+    "url": "https://github.com/dor2500/pihole-plus/releases/tag/v1.19.1",
     "assets": 0
    },
    "readme": {
@@ -2242,8 +2422,8 @@
      "🩺 Diagnostics & self-repair: every 10 minutes it checks DNS resolution, services, blocklist age, disk space, memory, the clock, failed system units and Pi-hole's own diagnosis …",
      "🔍 Why is it blocked?: tells you whether a site is really blocked right now. It asks Pi-hole the way a device does and reads what happened to each device. If it is blocked, it g…",
      "🛡️ Blocking check: in Pi-hole a list protects only the groups it is assigned to, so a TV or a child's tablet in its own group can quietly lose protection. This screen checks wh…",
-     "🤝 Sites with ads: want to support a site, or it breaks without its ads? Type its address and nothing on it is blocked: neither the site nor the ad networks it uses, which are f…",
-     "🔐 Face ID / fingerprint login: log in from your phone with a passkey instead of the password. The phone verifies you, the server checks the signature, and no password is stored…"
+     "🦠 VirusTotal check: send a site to VirusTotal, where dozens of security engines check it. If none of them warns about it and it is blocked at home, you are asked whether to exe…",
+     "🤝 Sites with ads: want to support a site, or it breaks without its ads? Type its address and nothing on it is blocked: neither the site nor the ad networks it uses, which are f…"
     ]
    },
    "images": [
@@ -2702,37 +2882,59 @@
   },
   {
    "name": "Stratum",
-   "description": "A modern archive manager for Windows, built with WinUI 3 and the 7-Zip engine",
+   "description": "Fast WinRAR-style archive manager for Windows, written in Rust. ZIP, 7Z, RAR, TAR, SFX. Hebrew and English, light and dark.",
    "url": "https://github.com/dor2500/Stratum",
-   "homepage": null,
-   "language": "C#",
+   "homepage": "https://dor2500.github.io/Stratum/",
+   "language": "Rust",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-11-13T19:00:51Z",
+   "pushedAt": "2026-12-20T00:32:23Z",
    "createdAt": "2026-11-12T05:39:31Z",
    "languages": {
-    "C#": 118898,
-    "PowerShell": 10493,
-    "C++": 7815
+    "Rust": 458751,
+    "PowerShell": 10238
    },
-   "release": null,
+   "release": {
+    "tag": "v1.1.0",
+    "name": "Stratum 1.1.0 – עברית ומצב כהה",
+    "date": "2026-12-20T00:32:23Z",
+    "url": "https://github.com/dor2500/Stratum/releases/tag/v1.1.0",
+    "assets": 2
+   },
    "readme": {
-    "summary": "A modern archive manager for Windows, built with WinUI 3 and the 7-Zip engine.",
-    "bullets": [
-     "Classic menu, no setup. In Stratum, open the settings menu (gear icon) and turn on",
-     "Windows 11 modern menu. Windows 11 only lists apps that have a package identity, so this"
-    ]
+    "summary": "RAR archives can be opened and extracted but not created: the RAR format is proprietary and its licence does not allow other tools to create RAR files.",
+    "bullets": []
    },
    "images": [
     {
      "src": "/shots/Stratum/00.webp",
-     "w": 1040,
-     "h": 700
+     "w": 1400,
+     "h": 936
     },
     {
      "src": "/shots/Stratum/01.webp",
-     "w": 1040,
-     "h": 700
+     "w": 1400,
+     "h": 936
+    },
+    {
+     "src": "/shots/Stratum/02.webp",
+     "w": 1400,
+     "h": 936
+    },
+    {
+     "src": "/shots/Stratum/03.webp",
+     "w": 1038,
+     "h": 864
+    },
+    {
+     "src": "/shots/Stratum/04.webp",
+     "w": 858,
+     "h": 612
+    },
+    {
+     "src": "/shots/Stratum/05.webp",
+     "w": 1400,
+     "h": 936
     }
    ],
    "videos": []
@@ -2938,6 +3140,72 @@
    "videos": []
   },
   {
+   "name": "TechFlex-Toolkit",
+   "description": "Production-ready Bilingual (Hebrew RTL / English LTR) IT Technician & System Deployment Toolkit (PowerShell + WPF + EXE)",
+   "url": "https://github.com/dor2500/TechFlex-Toolkit",
+   "homepage": "https://dor2500.github.io/TechFlex-Toolkit/",
+   "language": "PowerShell",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-19T20:28:14Z",
+   "createdAt": "2026-12-17T11:11:09Z",
+   "languages": {
+    "PowerShell": 1647120,
+    "Rust": 75497,
+    "C#": 2106,
+    "Batchfile": 314
+   },
+   "release": {
+    "tag": "v1.12.1",
+    "name": "TechFlex Toolkit v1.12.1",
+    "date": "2026-12-19T10:34:57Z",
+    "url": "https://github.com/dor2500/TechFlex-Toolkit/releases/tag/v1.12.1",
+    "assets": 4
+   },
+   "readme": {
+    "summary": "Run directly from an Administrator PowerShell window (auto-elevates if needed): הריצו ישירות מתוך חלון PowerShell (מבקש הרשאות מנהל אוטומטית):",
+    "bullets": [
+     "Instant live toggle between Hebrew (RightToLeft) and English (LeftToRight) and between Dark Mode and Light Mode without restarting.",
+     "Auto-detects Windows UI culture on startup.",
+     "Always-visible System Info Dashboard (Computer Name, Primary Active IPv4, MAC Address, Windows Version & Build, Online/Offline status) with Copy and Refresh buttons.",
+     "Non-blocking PowerShell Runspaces with a transparent, real-time line-by-line Live Execution Console (INFO, OK, WARN, ERR), live step status, elapsed timer (mm:ss), Copy Log, and…"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/TechFlex-Toolkit/00.webp",
+     "w": 1400,
+     "h": 877
+    },
+    {
+     "src": "/shots/TechFlex-Toolkit/01.webp",
+     "w": 1400,
+     "h": 877
+    },
+    {
+     "src": "/shots/TechFlex-Toolkit/02.webp",
+     "w": 1400,
+     "h": 877
+    },
+    {
+     "src": "/shots/TechFlex-Toolkit/03.webp",
+     "w": 1400,
+     "h": 877
+    },
+    {
+     "src": "/shots/TechFlex-Toolkit/04.webp",
+     "w": 1400,
+     "h": 877
+    },
+    {
+     "src": "/shots/TechFlex-Toolkit/05.webp",
+     "w": 1400,
+     "h": 877
+    }
+   ],
+   "videos": []
+  },
+  {
    "name": "templerun-hebrew-mod",
    "description": "Hebrew translation + visual restyle patcher for your own copy of Temple Run (Android). No game files included.",
    "url": "https://github.com/dor2500/templerun-hebrew-mod",
@@ -3045,6 +3313,98 @@
      "src": "/shots/tiktok-webos-tv/00.webp",
      "w": 1280,
      "h": 720
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "tuya-smart-darkmode",
+   "description": "Tuya Smart v7.14.0 with Dark Mode enabled by default and a refined Dark Slate UI theme",
+   "url": "https://github.com/dor2500/tuya-smart-darkmode",
+   "homepage": null,
+   "language": "Kotlin",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-16T06:20:49Z",
+   "createdAt": "2026-12-16T06:03:44Z",
+   "languages": {
+    "Kotlin": 51661,
+    "PowerShell": 2706
+   },
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Tuya Slate v1.0.0 — Dark Mode + IR Timer",
+    "date": "2026-12-16T06:20:50Z",
+    "url": "https://github.com/dor2500/tuya-smart-darkmode/releases/tag/v1.0.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "גרסה מאוחדת (Universal APK) של Tuya Smart 7.14.0 (881) עם מצב כהה (Dark Mode) מופעל כברירת מחדל ופלטת צבעים משודרגת (Dark Slate).",
+    "bullets": [
+     "com.tuya.smart7.14.0-darkmode.apk (~195 MB, קובץ מאוחד הכולל arm64-v8a, armeabi-v7a וכל צפיפויות המסך)."
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/tuya-smart-darkmode/00.webp",
+     "w": 1200,
+     "h": 420
+    },
+    {
+     "src": "/shots/tuya-smart-darkmode/01.webp",
+     "w": 1200,
+     "h": 660
+    }
+   ],
+   "videos": []
+  },
+  {
+   "name": "TwinAudio",
+   "description": "Stream identical Windows audio simultaneously to two USB headphones — plug & play, low latency, built-in GitHub Releases updater",
+   "url": "https://github.com/dor2500/TwinAudio",
+   "homepage": null,
+   "language": "Rust",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-19T22:12:58Z",
+   "createdAt": "2026-12-16T15:32:06Z",
+   "languages": {
+    "Rust": 97103,
+    "C#": 82122,
+    "PowerShell": 4761,
+    "Python": 2788,
+    "Inno Setup": 2025
+   },
+   "release": {
+    "tag": "v3.0.0",
+    "name": "TwinAudio v3.0.0 (Redesigned UI)",
+    "date": "2026-12-19T22:12:59Z",
+    "url": "https://github.com/dor2500/TwinAudio/releases/tag/v3.0.0",
+    "assets": 1
+   },
+   "readme": {
+    "summary": "The installer will be output to artifacts/installer/TwinAudio-Setup.exe.",
+    "bullets": [
+     "Windows 10 or Windows 11 (x64)",
+     ".NET 8 SDK (or newer)",
+     "Inno Setup 6 (to compile TwinAudio-Setup.exe)"
+    ]
+   },
+   "images": [
+    {
+     "src": "/shots/TwinAudio/00.webp",
+     "w": 1114,
+     "h": 1400
+    },
+    {
+     "src": "/shots/TwinAudio/01.webp",
+     "w": 1114,
+     "h": 1400
+    },
+    {
+     "src": "/shots/TwinAudio/02.webp",
+     "w": 990,
+     "h": 1400
     }
    ],
    "videos": []
@@ -3367,6 +3727,29 @@
    "videos": []
   },
   {
+   "name": "WinFlexOS",
+   "description": "WinFlexOS 26H2 website: Windows 11 without the noise",
+   "url": "https://github.com/dor2500/WinFlexOS",
+   "homepage": "https://dor2500.github.io/WinFlexOS/",
+   "language": "HTML",
+   "stars": 0,
+   "topics": [],
+   "pushedAt": "2026-12-19T20:44:51Z",
+   "createdAt": "2026-12-19T14:30:35Z",
+   "languages": {
+    "HTML": 16886,
+    "CSS": 11120,
+    "JavaScript": 1566
+   },
+   "release": null,
+   "readme": {
+    "summary": "The website for WinFlexOS 26H2, a customized Windows 11 Pro build with a one-screen installer, a local account, dark mode and Office preinstalled.",
+    "bullets": []
+   },
+   "images": [],
+   "videos": []
+  },
+  {
    "name": "WinFlexOS-Setup",
    "description": "WinFlexOS-Setup",
    "url": "https://github.com/dor2500/WinFlexOS-Setup",
@@ -3374,10 +3757,10 @@
    "language": "PowerShell",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-10-11T18:10:56Z",
+   "pushedAt": "2026-12-19T12:24:46Z",
    "createdAt": "2026-06-23T18:38:29Z",
    "languages": {
-    "PowerShell": 371866
+    "PowerShell": 371872
    },
    "release": null,
    "readme": {

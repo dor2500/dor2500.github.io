@@ -136,9 +136,9 @@ export const CURATED: Record<string, Curated> = {
     platforms: ['windows'], stack: ['JavaScript', 'Electron', 'WebSockets'],
   },
   Stratum: {
-    category: 'windows',
-    tagline: { en: 'An archive manager for Windows on WinUI 3 and the 7-Zip engine', he: 'מנהל ארכיונים ל-Windows ב-WinUI 3 על מנוע 7-Zip' },
-    platforms: ['windows'], stack: ['C#', 'WinUI 3', '7-Zip'],
+    category: 'windows', wide: true, coverIndex: 1,
+    tagline: { en: 'A fast WinRAR-style archive manager written in Rust: ZIP, 7Z, RAR, TAR and SFX, in Hebrew and English, light and dark', he: 'מנהל ארכיונים מהיר בסגנון WinRAR, כתוב ב-Rust: ‏ZIP, ‏7Z, ‏RAR, ‏TAR ו-SFX, בעברית ובאנגלית, בהיר וכהה' },
+    platforms: ['windows'], stack: ['Rust', 'Win32', 'Hebrew RTL'],
   },
   'exe-signer': {
     category: 'windows',
