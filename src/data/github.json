@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:34:48.018Z",
+ "generatedAt": "2026-12-20T06:05:11.474Z",
  "profile": {
   "login": "dor2500",
   "url": "https://github.com/dor2500",
@@ -792,10 +792,10 @@
    "language": "TypeScript",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-19T12:02:06Z",
+   "pushedAt": "2026-12-20T00:35:39Z",
    "createdAt": "2026-11-21T14:05:38Z",
    "languages": {
-    "TypeScript": 223357,
+    "TypeScript": 223968,
     "CSS": 18099,
     "JavaScript": 7688,
     "HTML": 2648,
@@ -2888,21 +2888,21 @@
    "language": "Rust",
    "stars": 0,
    "topics": [],
-   "pushedAt": "2026-12-20T00:32:23Z",
+   "pushedAt": "2026-12-20T06:03:20Z",
    "createdAt": "2026-11-12T05:39:31Z",
    "languages": {
-    "Rust": 458751,
-    "PowerShell": 10238
+    "Rust": 535739,
+    "PowerShell": 10658
    },
    "release": {
-    "tag": "v1.1.0",
-    "name": "Stratum 1.1.0 – עברית ומצב כהה",
-    "date": "2026-12-20T00:32:23Z",
-    "url": "https://github.com/dor2500/Stratum/releases/tag/v1.1.0",
+    "tag": "v1.2.0",
+    "name": "Stratum 1.2.0 – עדכונים והתקנה בפקודה אחת",
+    "date": "2026-12-20T06:03:20Z",
+    "url": "https://github.com/dor2500/Stratum/releases/tag/v1.2.0",
     "assets": 2
    },
    "readme": {
-    "summary": "RAR archives can be opened and extracted but not created: the RAR format is proprietary and its licence does not allow other tools to create RAR files.",
+    "summary": "The quickest way: paste this into PowerShell (no admin rights needed).",
     "bullets": []
    },
    "images": [
