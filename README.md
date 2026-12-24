@@ -16,3 +16,7 @@ sh scripts/deploy.sh   # build and push dist/ to the gh-pages branch
 ```
 
 Taglines, categories, platforms and stack tags for each repo live in `src/data/curated.ts`. New repos only appear once they have an entry there.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
